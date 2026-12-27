@@ -6,7 +6,8 @@ Thank you for helping to improve ColorSubs.
 
 1. Check in the [list of issues](https://github.com/ColorSubs/ColorSubs/issues) whether somebody has reported it already.
 2. In ColorSubs, click the bug icon at the bottom right and describe what happened. The app adds the technical details and removes personal ones.
-3. Click **Copy it and open GitHub** and paste the report into the form.
+3. If it helps, click **Add a picture of the app**. **Hide something** covers private parts.
+4. Click **Copy it and open GitHub** and paste the report into the form. Then go back, click **Copy the picture** and paste it there too.
 
 Issues are public. Please don't include private information, and attach a video or a subtitle file only if you are allowed to share it.
 

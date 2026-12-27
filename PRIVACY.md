@@ -15,7 +15,7 @@ Nothing about you or your files is sent in any of these cases.
 
 ## Bug reports
 
-The app never sends a report. It puts the text together, shows you all of it, and copies it when you click the button. It takes out your name, the name of your PC and the names of your files. When you paste it on GitHub, everybody can read it.
+The app never sends a report. It puts the text together, shows you all of it, and copies it when you click the button. It takes out your name, the name of your PC and the names of your files. You can add a picture. It shows only the windows of ColorSubs, never your desktop or another program, and you can cover parts of it before you copy it. When you paste the report or the picture on GitHub, everybody can see it.
 
 ## The browser extension
 

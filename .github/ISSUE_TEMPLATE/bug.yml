@@ -16,4 +16,4 @@ body:
     id: report
     attributes:
       label: Report from the app
-      description: In ColorSubs, click the bug icon at the bottom right, then "Copy it and open GitHub". Paste the report here with Ctrl+V.
+      description: In ColorSubs, click the bug icon at the bottom right, then "Copy it and open GitHub". Paste the report here with Ctrl+V. You can paste a picture into the same field.

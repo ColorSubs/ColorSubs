@@ -1873,3 +1873,35 @@ Copy it and open GitHub
 = Copiar y abrir GitHub
 Copied! Paste it on the page that opens now with Ctrl+V.
 = ¡Copiado! Pégalo con Ctrl+V en la página que se abre ahora.
+Add a picture of the app
+= Añadir una imagen de la app
+Or paste your own picture with Ctrl+V.
+= O pega tu propia imagen con Ctrl+V.
+This is the picture.
+= Esta es la imagen.
+Everybody who gets it can see your subtitles and your video in it.
+= Quien la reciba podrá ver en ella tus subtítulos y tu vídeo.
+Copy the picture
+= Copiar la imagen
+Hide something
+= Tapar algo
+The picture is copied!
+= ¡La imagen está copiada!
+Now you can paste it with Ctrl+V.
+= Ahora puedes pegarla con Ctrl+V.
+After that, come back here, click "Copy the picture" and paste it there too.
+= Después vuelve aquí, haz clic en "Copiar la imagen" y pégala allí también.
+The picture is next to it.
+= La imagen está al lado.
+Drag over everything that nobody should see.
+= Arrastra sobre todo lo que nadie deba ver.
+Click it to see it big and to hide something
+= Haz clic para verla en grande y tapar algo
+The names of your files, your PC and you are taken out of the text.
+= Los nombres de tus archivos, de tu PC y el tuyo se quitan del texto.
+Undo
+= Deshacer
+Remove
+= Quitar
+Saved.
+= Guardado.

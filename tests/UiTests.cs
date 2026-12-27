@@ -196,7 +196,7 @@ namespace YTColorSubtitles
             w.Show();
             foreach (string p in new[] { "NotesPopup", "ExportPopup", "SoundsPopup", "CrewPopup" }) Unseen(C<Popup>(p));
             Wait(500);
-            try { if (args.Length > 1 && args[1] == "studio") Studio(); else if (args.Length > 1 && args[1] == "settings") Settings(); else if (args.Length > 1 && args[1] == "sight") SightFor(); else if (args.Length > 1 && args[1] == "readme") typeof(UiTests).GetMethod("Readme", BindingFlags.NonPublic | BindingFlags.Static).Invoke(null, new object[] { args }); else if (args.Length > 1 && args[1] == "page") AroundTheVideo(); else if (args.Length > 1 && args[1] == "github") OnGitHub(); else if (args.Length > 1 && args[1] == "follow") { if (args.Length > 2) { w.LoadVideo(args[2]); Wait(2000); } FollowSomebody(); TubeLinks(null); } else if (args.Length > 1 && args[1] == "fix") { FixTimes(); OneColorForAll(); } else if (args.Length > 1 && args[1] == "dark") RealFile(args[2]); else if (args.Length > 1 && args[1] == "trailer") TrailerPictures(args[2]); else if (args.Length > 1 && args[1] == "features") FeaturePictures(args[2]); else if (args.Length > 1 && args[1] == "opening") OpeningPictures(args[2]); else if (args.Length > 1 && args[1] == "burst") BurstPictures(args[2]); else if (args.Length > 1 && args[1] == "voice") Voiceover(); else if (args.Length > 1 && args[1] == "browser") StraightToYouTube(); else if (args.Length > 1 && args[1] == "film") typeof(UiTests).GetMethod("Film").Invoke(null, new object[] { args }); else if (args.Length > 1 && args[1] == "switch") { Monkey(2, 500); Switching(args[2]); } else if (args.Length > 1 && args[1] == "lang") Languages(args[2]); else if (args.Length > 1 && args[1] == "begin") Beginning(); else if (args.Length > 1 && args[1] == "pictures") NewsPictures(args[2]); else if (args.Length > 1 && args[1] == "bugs") Bugs(); else if (args.Length > 1 && args[1] == "type") TypeWords(); else if (args.Length > 1 && args[1] == "colors") OneColorForAll(); else if (args.Length > 1 && args[1] == "quick") QuickChanges(args[2]); else if (args.Length > 1 && args[1] == "pick") PickWords(); else if (args.Length > 1 && args[1] == "badges") BadgeShelf(); else if (args.Length > 1 && args[1] == "folder") WholeFolder(args[2]); else if (args.Length > 1 && args[1] == "magic") MagicButton(args.Skip(2).ToArray()); else if (args.Length > 1 && args[1] == "tube") TubeLinks(args.Length > 2 ? args[2] : null); else if (args.Length > 1 && args[1] == "people") People(Path.Combine(Path.GetDirectoryName(outDir), "speechtest", "people.wav"), new List<SpokenSegment> { new SpokenSegment { Start = 0, End = 2000, Text = "Hello" } }); else if (args.Length > 1 && args[1] == "monkey") Monkey(int.Parse(args[2]), int.Parse(args[3])); else if (args.Length > 1 && args[1] == "looks") { Surfaces(); Themes(); GlowSettings(); PresetGallery(); } else if (args.Length > 1 && args[1] == "three") { UnsureWords(); TwoLanguages(); MiniVideo(); Tracks(Path.Combine(Path.GetDirectoryName(outDir), "media", "tracks")); } else if (args.Length > 1 && args[1] == "two") { UpdateMessage(); WhoIsThis(); Staying(); NamesSpellingSides(); ManyTranslations(); } else if (args.Length > 1 && args[1] == "song") { SafetyCopies(); SongButton(); if (args.Length > 2) RealSong(args[2]); } else if (args.Length > 1 && args[1] == "last") { FixTimes(); BigLetters(); NamesSpellingSides(); Tutorial(); PresetGallery(); FindReplace(); } else if (args.Length > 1 && args[1] == "tour") { Tutorial(); PresetGallery(); GlowSettings(); } else if (args.Length > 1 && args[1] == "timeline") { BetterTimeline(); SoundWaves(); ScreenSizes(); } else if (args.Length > 1 && args[1] == "sizes") ScreenSizes(); else if (args.Length > 1 && args[1] == "sounds") SoundList(); else if (args.Length > 1 && args[1] == "find") { PresetGallery(); FindReplace(); MyPresets(); FixTimes(); } else if (args.Length > 1 && args[1] == "kinds") Kinds(Path.Combine(Path.GetDirectoryName(outDir), "media", "in")); else if (args.Length > 1 && args[1] == "glow") { Themes(); GlowSettings(); } else if (args.Length > 1 && args[1] == "fancy") Fancy(); else if (args.Length > 1 && args[1] == "new") { SoundWaves(); PresetGallery(); Translating(); } else Steps(args); }
+            try { if (args.Length > 1 && args[1] == "studio") Studio(); else if (args.Length > 1 && args[1] == "settings") Settings(); else if (args.Length > 1 && args[1] == "sight") SightFor(); else if (args.Length > 1 && args[1] == "readme") typeof(UiTests).GetMethod("Readme", BindingFlags.NonPublic | BindingFlags.Static).Invoke(null, new object[] { args }); else if (args.Length > 1 && args[1] == "page") AroundTheVideo(); else if (args.Length > 1 && args[1] == "github") { OnGitHub(); PictureOfTheApp(); } else if (args.Length > 1 && args[1] == "follow") { if (args.Length > 2) { w.LoadVideo(args[2]); Wait(2000); } FollowSomebody(); TubeLinks(null); } else if (args.Length > 1 && args[1] == "fix") { FixTimes(); OneColorForAll(); } else if (args.Length > 1 && args[1] == "dark") RealFile(args[2]); else if (args.Length > 1 && args[1] == "trailer") TrailerPictures(args[2]); else if (args.Length > 1 && args[1] == "features") FeaturePictures(args[2]); else if (args.Length > 1 && args[1] == "opening") OpeningPictures(args[2]); else if (args.Length > 1 && args[1] == "burst") BurstPictures(args[2]); else if (args.Length > 1 && args[1] == "voice") Voiceover(); else if (args.Length > 1 && args[1] == "browser") StraightToYouTube(); else if (args.Length > 1 && args[1] == "film") typeof(UiTests).GetMethod("Film").Invoke(null, new object[] { args }); else if (args.Length > 1 && args[1] == "switch") { Monkey(2, 500); Switching(args[2]); } else if (args.Length > 1 && args[1] == "lang") Languages(args[2]); else if (args.Length > 1 && args[1] == "begin") Beginning(); else if (args.Length > 1 && args[1] == "pictures") NewsPictures(args[2]); else if (args.Length > 1 && args[1] == "bugs") Bugs(); else if (args.Length > 1 && args[1] == "type") TypeWords(); else if (args.Length > 1 && args[1] == "colors") OneColorForAll(); else if (args.Length > 1 && args[1] == "quick") QuickChanges(args[2]); else if (args.Length > 1 && args[1] == "pick") PickWords(); else if (args.Length > 1 && args[1] == "badges") BadgeShelf(); else if (args.Length > 1 && args[1] == "folder") WholeFolder(args[2]); else if (args.Length > 1 && args[1] == "magic") MagicButton(args.Skip(2).ToArray()); else if (args.Length > 1 && args[1] == "tube") TubeLinks(args.Length > 2 ? args[2] : null); else if (args.Length > 1 && args[1] == "people") People(Path.Combine(Path.GetDirectoryName(outDir), "speechtest", "people.wav"), new List<SpokenSegment> { new SpokenSegment { Start = 0, End = 2000, Text = "Hello" } }); else if (args.Length > 1 && args[1] == "monkey") Monkey(int.Parse(args[2]), int.Parse(args[3])); else if (args.Length > 1 && args[1] == "looks") { Surfaces(); Themes(); GlowSettings(); PresetGallery(); } else if (args.Length > 1 && args[1] == "three") { UnsureWords(); TwoLanguages(); MiniVideo(); Tracks(Path.Combine(Path.GetDirectoryName(outDir), "media", "tracks")); } else if (args.Length > 1 && args[1] == "two") { UpdateMessage(); WhoIsThis(); Staying(); NamesSpellingSides(); ManyTranslations(); } else if (args.Length > 1 && args[1] == "song") { SafetyCopies(); SongButton(); if (args.Length > 2) RealSong(args[2]); } else if (args.Length > 1 && args[1] == "last") { FixTimes(); BigLetters(); NamesSpellingSides(); Tutorial(); PresetGallery(); FindReplace(); } else if (args.Length > 1 && args[1] == "tour") { Tutorial(); PresetGallery(); GlowSettings(); } else if (args.Length > 1 && args[1] == "timeline") { BetterTimeline(); SoundWaves(); ScreenSizes(); } else if (args.Length > 1 && args[1] == "sizes") ScreenSizes(); else if (args.Length > 1 && args[1] == "sounds") SoundList(); else if (args.Length > 1 && args[1] == "find") { PresetGallery(); FindReplace(); MyPresets(); FixTimes(); } else if (args.Length > 1 && args[1] == "kinds") Kinds(Path.Combine(Path.GetDirectoryName(outDir), "media", "in")); else if (args.Length > 1 && args[1] == "glow") { Themes(); GlowSettings(); } else if (args.Length > 1 && args[1] == "fancy") Fancy(); else if (args.Length > 1 && args[1] == "new") { SoundWaves(); PresetGallery(); Translating(); } else Steps(args); }
             catch (Exception ex) { failed++; Console.WriteLine("CRASH " + ex); }
             if (texts.Count > 0) File.WriteAllLines(Environment.GetEnvironmentVariable("COLLECT_TEXTS"), texts.OrderBy(t => t, StringComparer.Ordinal).Select(t => t.Replace("\r", "").Replace("\n", "\\n")), new System.Text.UTF8Encoding(false));
             // The words of the tests must not stay in Windows, where the real app would find them.
@@ -710,6 +710,7 @@ namespace YTColorSubtitles
             AroundTheVideo();
             FollowSomebody();
             OnGitHub();
+            PictureOfTheApp();
             MiniVideo();
             Tracks(Path.Combine(Path.GetDirectoryName(outDir), "media", "tracks"));
             TubeLinks(null);
@@ -1858,6 +1859,104 @@ namespace YTColorSubtitles
         static string AllHex() { return string.Join(" ", Enumerable.Range(0, Doc.Lines.Count).Select(i => Hex(i))); }
 
         /// <summary>One picked color for everything a person says, or for all subtitles in the same color.</summary>
+        /// <summary>A picture for a bug report: only the app is in it, parts can be covered, and the clipboard gets it.</summary>
+        static void PictureOfTheApp()
+        {
+            Action<object> put = AppPicture.ToClipboard;
+            List<IDataObject> got = new List<IDataObject>();
+            AppPicture.ToClipboard = o => got.Add((IDataObject)o);
+            try
+            {
+                foreach (bool idea in new[] { false, true })
+                {
+                    BugWindow b = new BugWindow(idea) { WindowStartupLocation = WindowStartupLocation.Manual, Left = w.Left + 60, Top = w.Top + 40, ShowActivated = false };
+                    b.Show(); Wait(150);
+                    Func<string, Button> find = t => Inside<Button>(b).First(q => q.Content as string == t);
+                    Action<string> press = t => find(t).RaiseEvent(new RoutedEventArgs(ButtonBase.ClickEvent));
+                    Func<string> says = () => string.Join(" ", Inside<TextBlock>(b).Where(t => t.IsVisible).Select(t => t.Text));
+                    Check("no picture without a click", b.Picture == null && find("Add a picture of the app").IsVisible && !find("Copy the picture").IsVisible);
+                    if (!idea) Check("without a picture the subtitles aren't in it", says().Contains("Your subtitles aren't in it"));
+                    press("Add a picture of the app"); Wait(200);
+                    System.Windows.Media.Imaging.BitmapSource pic = b.Picture;
+                    FrameworkElement inside = (FrameworkElement)w.Content;
+                    Point size = (Point)(inside.PointToScreen(new Point(inside.ActualWidth, inside.ActualHeight)) - inside.PointToScreen(new Point()));
+                    double k = Math.Min(1, 2560 / size.X);
+                    Check("the picture has the size of the app", pic != null && Math.Abs(pic.PixelWidth - size.X * k) < 3 && Math.Abs(pic.PixelHeight - size.Y * k) < 3 && pic.Format == PixelFormats.Bgr32, pic == null ? "none" : pic.PixelWidth + "x" + pic.PixelHeight + " " + size);
+                    int colors = ColorsIn(pic, new Int32Rect(0, 0, pic.PixelWidth, pic.PixelHeight));
+                    Check("the app is really in it", colors > 40, colors.ToString());
+                    Check("it says what can be seen", says().Contains("can see your subtitles") && !says().Contains("Your subtitles aren't in it") && !find("Add a picture of the app").IsVisible);
+                    Check("it fits on a small screen", b.ActualHeight < 740, b.ActualHeight.ToString());
+                    if (idea) { press("Remove"); Check("and it can go away again", b.Picture == null && find("Add a picture of the app").IsVisible); b.Close(); continue; }
+                    Shot("731-picture", (FrameworkElement)b.Content);
+                    File.WriteAllBytes(Path.Combine(outDir, "732-picture-of-the-app.png"), AppPicture.Png(pic));
+                    press("Copy the picture");
+                    Check("the clipboard gets the picture", got.Count == 1 && got[0].GetDataPresent(DataFormats.Bitmap) && got[0].GetDataPresent("PNG") && !got[0].GetDataPresent(DataFormats.UnicodeText) && says().Contains("The picture is copied!"));
+                    press("Copy the report");
+                    Check("and the text by itself", got.Count == 2 && (string)got[1].GetData(DataFormats.UnicodeText) == b.Report && !got[1].GetDataPresent(DataFormats.Bitmap) && says().Contains("Copy the picture\""));
+                    // Covering a part. A click alone and what was undone don't count.
+                    Int32Rect corner = new Int32Rect(20, 20, pic.PixelWidth / 4, pic.PixelHeight / 4);
+                    int before = ColorsIn(pic, corner);
+                    Action<Action<CoverWindow>> cover = how => { Answer("Hide something", y => how((CoverWindow)y)); press("Hide something"); Wait(80); };
+                    BindingFlags f = BindingFlags.NonPublic | BindingFlags.Instance;
+                    Action<CoverWindow, Point, Point> drag = (y, from, to) => { typeof(CoverWindow).GetMethod("Begin", f).Invoke(y, new object[] { from }); typeof(CoverWindow).GetMethod("To", f).Invoke(y, new object[] { to }); typeof(CoverWindow).GetMethod("End", f).Invoke(y, null); };
+                    Action<CoverWindow, string> hit = (y, t) => Inside<Button>(y).First(q => q.Content as string == t).RaiseEvent(new RoutedEventArgs(ButtonBase.ClickEvent));
+                    cover(y => { drag(y, new Point(5, 5), new Point(6, 6)); hit(y, "Done"); });
+                    Check("a click alone covers nothing", b.Picture == pic);
+                    cover(y => { drag(y, new Point(0, 0), new Point(9999, 9999)); hit(y, "Undo"); hit(y, "Done"); });
+                    Check("undo takes it away", b.Picture == pic);
+                    cover(y => { drag(y, new Point(0, 0), new Point(9999, 9999)); hit(y, "Cancel"); });
+                    Check("cancel changes nothing", b.Picture == pic);
+                    cover(y =>
+                    {
+                        double s = (double)typeof(CoverWindow).GetField("_k", f).GetValue(y);
+                        // From the bottom right to the top left, because people do that too.
+                        drag(y, new Point((corner.X + corner.Width) * s + 2, (corner.Y + corner.Height) * s + 2), new Point(corner.X * s - 2, corner.Y * s - 2));
+                        Wait(60); Shot("733-hide", (FrameworkElement)y.Content); hit(y, "Done");
+                    });
+                    Check("what is covered is gone, the rest stays", before > 3 && b.Picture != pic && ColorsIn(b.Picture, corner) == 1 && ColorsIn(b.Picture, new Int32Rect(pic.PixelWidth / 2, 0, pic.PixelWidth / 2, pic.PixelHeight)) > 20 && b.Picture.PixelWidth == pic.PixelWidth, before + " " + ColorsIn(b.Picture, corner));
+                    b.Close();
+                }
+                // Every language, with all the buttons.
+                string owner = Home.Owner;
+                Home.Owner = "octocat";
+                foreach (string[] l in Lang.All)
+                {
+                    Lang.Use(l[0]);
+                    List<string> gone = new List<string>();
+                    Lang.Seen = (t, found) => { if (!found && !gone.Contains(t)) gone.Add(t); };
+                    foreach (bool idea in new[] { false, true })
+                    {
+                        BugWindow b = new BugWindow(idea) { WindowStartupLocation = WindowStartupLocation.Manual, Left = -4000, Top = 0, ShowActivated = false };
+                        b.Show(); b.Picture = AppPicture.Take(b); Wait(200);
+                        FrameworkElement all = (FrameworkElement)b.Content;
+                        List<string> outside = Inside<Button>(b).Where(q => q.IsVisible && (q.TranslatePoint(new Point(), all).X < -1 || q.TranslatePoint(new Point(q.ActualWidth, 0), all).X > all.ActualWidth + 1)).Select(q => q.Content as string).ToList();
+                        Check(l[1] + ": all buttons fit", outside.Count == 0 && TooLong(all).Count == 0, string.Join(" | ", outside.Concat(TooLong(all))));
+                        if (!idea) Shot("734-" + l[0], all);
+                        b.Close();
+                    }
+                    CoverWindow c = new CoverWindow(AppPicture.Take()) { WindowStartupLocation = WindowStartupLocation.Manual, Left = -4000, Top = 0, ShowActivated = false };
+                    c.Show(); Wait(80); c.Close();
+                    Lang.Seen = null;
+                    if (l[0] != "en") Check(l[1] + ": the picture speaks it", !gone.Any(t => Regex.IsMatch(t, "picture|Drag|Undo|Hide|taken out")), string.Join(" | ", gone.Take(20)));
+                }
+                Lang.Use("en");
+                Home.Owner = owner;
+                // Windows sometimes says that a picture from the clipboard is see-through everywhere.
+                byte[] clear = { 10, 20, 200, 0, 10, 20, 200, 0 }, back = new byte[8];
+                AppPicture.Solid(System.Windows.Media.Imaging.BitmapSource.Create(2, 1, 96, 96, PixelFormats.Bgra32, null, clear, 8)).CopyPixels(back, 8, 0);
+                Check("a pasted picture isn't black", back[0] == 10 && back[1] == 20 && back[2] == 200);
+            }
+            finally { AppPicture.ToClipboard = put; }
+        }
+
+        /// <summary>How many colors there are in a part of a picture.</summary>
+        static int ColorsIn(System.Windows.Media.Imaging.BitmapSource b, Int32Rect part)
+        {
+            int[] all = new int[part.Width * part.Height];
+            b.CopyPixels(part, all, part.Width * 4, 0);
+            return all.Select(c => c & 0xFFFFFF).Distinct().Count();
+        }
+
         /// <summary>When the app has a home on GitHub: updates come from there, and somebody can write down a bug or an idea there.</summary>
         static void OnGitHub()
         {
@@ -1874,6 +1973,8 @@ namespace YTColorSubtitles
             Directory.CreateDirectory(Updates.Folder); File.WriteAllText(Path.Combine(Updates.Folder, "update.json"), "{}");
             Check("but versions from this PC go first", Updates.Source == Updates.Folder && !Updates.IsOnline);
             opened.Clear();
+            Action<object> put = AppPicture.ToClipboard;
+            AppPicture.ToClipboard = delegate { };
             BugWindow w2 = open(true);
             Inside<TextBox>(w2).First(t => !t.IsReadOnly).Text = "My secret idea";
             Shot("730-github", (FrameworkElement)w2.Content);
@@ -1881,6 +1982,7 @@ namespace YTColorSubtitles
             send(w2).RaiseEvent(new RoutedEventArgs(ButtonBase.ClickEvent)); Wait(100);
             Check("the page opens, and what they wrote isn't in its address", opened.Count == 1 && opened[0] == "https://github.com/octocat/ColorSubs/issues/new?template=idea.yml", string.Join(" ", opened));
             w2.Close();
+            AppPicture.ToClipboard = put;
             Directory.Delete(Updates.Folder, true);
             Home.Owner = owner; Updates.Folder = folder; Updates.SourceFile = source;
         }

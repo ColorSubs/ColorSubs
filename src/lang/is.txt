@@ -1873,3 +1873,35 @@ Copy it and open GitHub
 = Afrita og opna GitHub
 Copied! Paste it on the page that opens now with Ctrl+V.
 = Afritað! Límdu það á síðuna sem opnast núna með Ctrl+V.
+Add a picture of the app
+= Bæta við mynd af forritinu
+Or paste your own picture with Ctrl+V.
+= Eða límdu þína eigin mynd með Ctrl+V.
+This is the picture.
+= Þetta er myndin.
+Everybody who gets it can see your subtitles and your video in it.
+= Allir sem fá hana geta séð textana þína og myndbandið þitt á henni.
+Copy the picture
+= Afrita myndina
+Hide something
+= Fela eitthvað
+The picture is copied!
+= Myndin er afrituð!
+Now you can paste it with Ctrl+V.
+= Nú geturðu límt hana með Ctrl+V.
+After that, come back here, click "Copy the picture" and paste it there too.
+= Komdu svo aftur hingað, smelltu á "Afrita myndina" og límdu hana þar líka.
+The picture is next to it.
+= Myndin er við hliðina.
+Drag over everything that nobody should see.
+= Dragðu yfir allt sem enginn á að sjá.
+Click it to see it big and to hide something
+= Smelltu á hana til að sjá hana stóra og fela eitthvað
+The names of your files, your PC and you are taken out of the text.
+= Nöfn skránna þinna, tölvunnar þinnar og þitt eigið eru tekin úr textanum.
+Undo
+= Afturkalla
+Remove
+= Fjarlægja
+Saved.
+= Vistað.
