@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="is"><head><meta charset="utf-8"><title>A copy of the subtitles page, for tests</title>
+<style>
+  body { font: 14px sans-serif; background: #111; color: #eee; margin: 20px; min-height: 100vh; }
+  ytgn-video-translations-section, ytgn-video-translations-list, ytgn-video-translation-row, ytgn-video-translation-cell-captions, ytgn-video-translation-hover-cell, ytgn-video-translation-cell-metadata, ytcp-button, ytcp-icon-button, tp-yt-paper-item, tp-yt-paper-radio-button { display: block; }
+  ytgn-video-translation-row > div { display: flex; gap: 30px; padding: 8px; border-bottom: 1px solid #333; }
+  .tablecell-language { width: 260px; } ytgn-video-translation-cell-captions { width: 260px; min-height: 20px; }
+  tp-yt-paper-dialog { display: none; position: fixed; inset: 60px; background: #222; border: 1px solid #555; overflow: auto; padding: 12px; } tp-yt-paper-dialog.on { display: block; }
+  yt-icon { display: inline-block; width: 12px; height: 12px; background: #888; } input[type=file] { display: none; } .off { opacity: .4; }
+</style></head><body><script>
+// The same names, order and habits as the real page had on 27 December 2026. The texts are Icelandic on purpose: the extension must not need them.
+"use strict";
+const NAMES = { en: "Enska", "en-GB": "Enska (Bretland)", de: "Þýska", is: "Íslenska", es: "Spænska", "zh-Hans": "Kínverska (einfölduð)", "zh-Hant": "Kínverska (hefðbundin)", iw: "Hebreska" };
+const q = new URLSearchParams(location.search);
+const state = window.state = { rows: [], log: [], editor: null };
+const el = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) k.startsWith("on") ? e.addEventListener(k.slice(2), v) : e.setAttribute(k, v); e.append(...kids); return e; };
+const dialog = (outer, id = "dialog") => { const d = el("tp-yt-paper-dialog", { id }), o = el(outer, {}, el("ytcp-dialog", {}, d)); document.body.append(o); d.outer = o; return d; };
+const show = (d, on = true) => d.classList.toggle("on", on);
+
+const section = el("ytgn-video-translations-section"); document.body.append(section);
+const menu = dialog("ytcp-text-menu"), editor = dialog("ytve-captions-editor-modal"), confirm_ = dialog("ytcp-confirmation-dialog"), exit = dialog("ytve-captions-editor-exit-confirmation-dialog"), upload = dialog("ytve-captions-editor-upload-dialog");
+
+function openMenu(items) { menu.replaceChildren(...items.map(([id, text, act]) => el("tp-yt-paper-item", { "test-id": id, onclick: () => { show(menu, false); act(); } }, text))); setTimeout(() => show(menu), 80); }
+document.addEventListener("keydown", e => { if (e.key === "Escape") show(menu, false); });
+
+function add(code, more = {}) { const r = Object.assign({ code, captions: null, auto: false, video: false, status: "" }, more); state.rows.push(r); draw(); return r; }
+function draw() {
+  const list = el("ytgn-video-translations-list");
+  for (const r of state.rows) {
+    const name = NAMES[r.code] + (r.auto && state.rows.some(x => x.code === r.code && !x.auto) ? " (sjálfvirkir skjátextar)" : r.video ? " (tungumál myndskeiðs)" : "");
+    const cell = el("div", { id: "cell-container" }), cap = el("ytgn-video-translation-cell-captions", {}, el("div", { class: "captions-hover-cell-container" }, el("ytgn-video-translation-hover-cell", {}, cell)), el("input", { id: "captions-file-loader", type: "file" }));
+    const calm = () => cell.replaceChildren(el("div", { id: "info-container" }, r.captions ? (r.status + (r.auto ? " Sjálfvirkt" : "")) : "–"));
+    calm();
+    cell.addEventListener("mouseenter", () => setTimeout(() => cell.replaceChildren(...(r.captions ? [el("ytcp-icon-button", { id: "captions-edit", onclick: () => edit(r) }, "breyta"), el("ytcp-icon-button", { id: "captions-delete", onclick: () => state.log.push("DELETED") }, "eyða")] : [el("ytcp-icon-button", { id: "captions-add", onclick: () => openEditor(r) }, "bæta við")])), 60));
+    cell.addEventListener("mouseleave", calm);
+    const lock = el("yt-icon", { icon: r.auto ? "yt-sys-icons:lock" : "yt-sys-icons:other" });
+    list.append(el("ytgn-video-translation-row", {}, el("div", { id: "row-container" }, el("div", { class: "tablecell-language" }, el("div", { class: "language-text" }, name)), cap, meta(r, lock))));
+  }
+  const b = el("ytcp-button", { id: "add-translations-button", onclick: () => openMenu(Object.entries(NAMES).filter(([c]) => q.get("no") !== c).map(([c, n]) => [c, n, () => setTimeout(() => add(c), 150)])) }, "Bæta við tungumáli");
+  section.replaceChildren(list, b);
+}
+// The title of a language. The one of the video itself can be changed, but not deleted, exactly like on the real page.
+function meta(r, lock) {
+  if (r.auto && !r.video) return el("ytgn-video-translation-cell-metadata", {}, lock, "Óhæft");
+  const cell = el("div", { id: "cell-container" }), calm = () => cell.replaceChildren(...(r.auto ? [lock] : []), r.video || r.title ? "Birt" : "–");
+  calm();
+  cell.addEventListener("mouseenter", () => setTimeout(() => cell.replaceChildren(...(r.video || r.title ? [el("ytcp-icon-button", { id: "metadata-edit", onclick: () => titleEditor(r) }, "breyta"), ...(r.video ? [] : [el("ytcp-icon-button", { id: "metadata-delete", onclick: () => state.log.push("DELETED") }, "eyða")])] : [el("ytcp-icon-button", { id: "metadata-add", onclick: () => titleEditor(r) }, "bæta við")])), 60));
+  cell.addEventListener("mouseleave", calm);
+  return el("ytgn-video-translation-cell-metadata", {}, el("div", { class: "metadata-hover-cell-container" }, el("ytgn-video-translation-hover-cell", {}, cell)));
+}
+function titleEditor(r) {
+  if (r.video) state.log.push("ORIGINAL OPENED");
+  // YouTube makes a new window every time and leaves the old one hidden in the page, with everything that was in it.
+  const metaEditor = el("tp-yt-paper-dialog", { id: "metadata-editor" }); document.body.append(el("ytgn-metadata-editor", {}, metaEditor));
+  const field = (id, value) => el("ytcp-form-textarea", { id, style: "display:block" }, el("textarea", {}, value || ""));
+  const title = field("translated-title", ""), about = field("translated-description", ""), t = title.firstChild, a = about.firstChild;
+  const go = el("ytcp-button", { id: "publish-button", type: "filled", "aria-disabled": "true", onclick: () => { if (go.getAttribute("aria-disabled") === "true") return; r.title = t.value; r.about = a.value; state.log.push("title " + r.code); setTimeout(() => { show(metaEditor, false); draw(); }, 500); } }, "Birta");
+  const bye = el("ytcp-button", { id: "cancel-button", type: "tonal", onclick: () => setTimeout(() => { show(metaEditor, false); draw(); }, 900) }, "Hætta við");
+  const look = () => { const ok = t.value.trim() && t.value.length <= 100 && a.value.length <= 5000 && !/[<>]/.test(t.value + a.value) && (t.value !== (r.title || "") || a.value !== (r.about || "")); go.setAttribute("aria-disabled", String(!ok)); bye.id = "dismiss-button"; };
+  t.addEventListener("input", look); a.addEventListener("input", look);
+  metaEditor.replaceChildren(NAMES[r.code], field("original-title", "Frumtitill"), title, field("original-description", ""), about, go, bye);
+  setTimeout(() => { show(metaEditor); setTimeout(() => { t.value = r.title || ""; a.value = r.about || ""; }, 150); }, 150);
+}
+function edit(r) {
+  if (!r.auto) return openEditor(r);
+  confirm_.replaceChildren("Skrifa yfir", el("ytcp-button", { id: "cancel-button", onclick: () => show(confirm_, false) }, "Hætta við"), el("ytcp-button", { id: "confirm-button", type: "filled", onclick: () => { show(confirm_, false); state.log.push("confirmed"); openEditor(state.rows.find(x => x.code === r.code && !x.auto) || r); } }, "Áfram"));
+  setTimeout(() => show(confirm_), 100);
+}
+function openEditor(r) {
+  state.editor = { row: r, text: r.captions, changed: false };
+  const paint = () => {
+    const full = state.editor.text, off = !state.editor.changed && !full;
+    const button = (id, text, act) => el("ytcp-button", { id, "aria-disabled": String(off), class: off ? "off" : "", onclick: () => { if (!off) act(); } }, text);
+    editor.replaceChildren(NAMES[r.code], button("save-draft-button", "Vista drög", () => { keep("Drög"); }), button("publish-button", "Birta", () => { keep("Birt"); setTimeout(close, 400); }), el("ytcp-icon-button", { id: "close-button", onclick: leave }, "loka"),
+      full ? el("ytcp-icon-button", { id: "more-actions-menu", onclick: () => openMenu([["download", "Sækja", () => { }], ["clear", "Hreinsa", () => state.log.push("CLEARED")], ["upload", "Hlaða upp skrá", openUpload]]) }, "⋮") : el("button", { id: "choose-upload-file", onclick: openUpload }, "Hlaða upp skrá"), el("pre", {}, full || ""));
+  };
+  state.editor.paint = paint; setTimeout(() => { paint(); show(editor); }, 150);
+}
+function keep(status) { const e = state.editor; e.changed = false; if (e.row.auto) { e.row = { code: e.row.code, auto: false, video: e.row.video, captions: null }; state.rows.unshift(e.row); } e.row.captions = e.text; e.row.status = status; state.log.push(status + " " + e.row.code); }
+function close() { show(editor, false); state.editor = null; draw(); }
+function leave() {
+  if (!state.editor.changed) return close();
+  exit.replaceChildren("Vista breytingar?", el("ytcp-button", { type: "tonal", onclick: () => { show(exit, false); close(); } }, "Henda"), el("ytcp-button", { type: "filled", onclick: () => { show(exit, false); keep("Drög"); setTimeout(close, 300); } }, "Vista drög"));
+  setTimeout(() => show(exit), 100);
+}
+const loader = el("input", { id: "captions-file-loader", type: "file" }); upload.outer.append(loader);
+loader.click = () => { state.log.push("FILE WINDOW"); };
+loader.addEventListener("change", async () => {
+  const f = loader.files[0]; if (!f) return;
+  const text = await f.text(); loader.value = "";
+  if (/BAD/.test(text)) return;
+  setTimeout(() => { show(upload, false); state.editor.text = text; state.editor.changed = true; state.log.push("file " + f.name); state.editor.paint(); }, 200);
+});
+function openUpload() {
+  upload.replaceChildren(el("tp-yt-paper-radio-button", { name: "with-timing", "aria-checked": "true" }, "Með tímasetningu"), el("tp-yt-paper-radio-button", { name: "without-timing", "aria-checked": "false" }, "Án"), el("ytcp-button", { type: "tonal", onclick: () => show(upload, false) }, "Hætta við"), el("ytcp-button", { type: "filled", onclick: () => loader.click() }, "Áfram"));
+  setTimeout(() => show(upload), 100);
+}
+function start() { add("en", { auto: true, captions: "automatic words", status: "Birt", video: true }); add("de", { captions: "meine eigenen", status: "Birt" }); }
+if (q.get("first")) {
+  section.append(el("div", { id: "no-language" }, el("ytcp-form-language-input", { id: "language-input", style: "display:block" }, "Veldu tungumál"), el("ytcp-button", { id: "confirm-button", onclick: () => { section.replaceChildren(); start(); } }, "Staðfesta")));
+} else start();
+</script></body></html>

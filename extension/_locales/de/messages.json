@@ -1,0 +1,272 @@
+{
+ "name": {
+  "message": "ColorSubs: farbige Untertitel hochladen"
+ },
+ "about": {
+  "message": "Bringt deine ColorSubs-Untertitel zu deinen YouTube-Videos: eine Sprache oder alle, ohne viel Klicken. Privat, sammelt nichts."
+ },
+ "button": {
+  "message": "Untertitel hinzufügen"
+ },
+ "close": {
+  "message": "Klein machen"
+ },
+ "remove": {
+  "message": "Aus der Liste nehmen"
+ },
+ "moreFiles": {
+  "message": "Weitere Dateien"
+ },
+ "dropHere": {
+  "message": "Untertitel hierher ziehen"
+ },
+ "dropMore": {
+  "message": "oder klicken und auswählen. Viele Sprachen auf einmal gehen auch."
+ },
+ "private": {
+  "message": "Privat: Deine Dateien gehen zu YouTube und sonst nirgendwohin."
+ },
+ "fromApp": {
+  "message": "aus der App"
+ },
+ "appThere": {
+  "message": "Mit der ColorSubs-App verbunden. Klicke dort auf Exportieren und dann auf Direkt zu YouTube."
+ },
+ "whichLanguage": {
+  "message": "Welche Sprache ist das?"
+ },
+ "wrongAss": {
+  "message": "Eine .ass-Datei ist für die ColorSubs-App. Öffne sie dort, klicke auf Exportieren und wähle Für YouTube. Zieh dann die .ytt-Datei hierher."
+ },
+ "wrongFile": {
+  "message": "\"$WHAT$\" ist keine Untertiteldatei.",
+  "placeholders": {
+   "what": {
+    "content": "$1"
+   }
+  }
+ },
+ "goTitle": {
+  "message": "Welches Video?"
+ },
+ "goSubtitles": {
+  "message": "Untertitel kommen auf die Seite „Untertitel“ deines Videos."
+ },
+ "goVideo": {
+  "message": "Klicke auf das Video, das deine Untertitel bekommen soll."
+ },
+ "goButton": {
+  "message": "Seite „Untertitel“ öffnen"
+ },
+ "howMe": {
+  "message": "Ich schaue es an und drücke selbst auf Veröffentlichen"
+ },
+ "howDraft": {
+  "message": "Als Entwürfe speichern, noch sieht sie niemand"
+ },
+ "howPublish": {
+  "message": "Sofort veröffentlichen"
+ },
+ "needLanguage": {
+  "message": "Wähle zuerst die Sprache"
+ },
+ "goOne": {
+  "message": "Zu YouTube bringen"
+ },
+ "goMany": {
+  "message": "Alle $WHAT$ zu YouTube bringen",
+  "placeholders": {
+   "what": {
+    "content": "$1"
+   }
+  }
+ },
+ "stop": {
+  "message": "Stopp"
+ },
+ "leaveIt": {
+  "message": "So lassen"
+ },
+ "replaceIt": {
+  "message": "Ersetzen"
+ },
+ "haveTitle": {
+  "message": "In dieser Sprache gibt es schon Untertitel: $WHAT$",
+  "placeholders": {
+   "what": {
+    "content": "$1"
+   }
+  }
+ },
+ "haveText": {
+  "message": "Jemand hat sie selbst hinzugefügt. Durch deine Datei ersetzen? Die alten sind dann weg."
+ },
+ "openTitle": {
+  "message": "Der Untertitel-Editor ist offen"
+ },
+ "openText": {
+  "message": "Schließ ihn zuerst, damit darin nichts verloren geht. Versuch es dann noch einmal."
+ },
+ "noLanguageTitle": {
+  "message": "YouTube hat diese Sprache nicht"
+ },
+ "noLanguageText": {
+  "message": "Wähle in der Liste eine andere und versuch es noch einmal."
+ },
+ "refusedTitle": {
+  "message": "YouTube hat diese Datei nicht genommen"
+ },
+ "refusedText": {
+  "message": "Exportiere sie in ColorSubs noch einmal mit „Für YouTube“ und probiere die neue Datei."
+ },
+ "lostTitle": {
+  "message": "Hier komme ich nicht weiter"
+ },
+ "lostText": {
+  "message": "Vielleicht ist YouTube langsam oder die Seite hat sich geändert. Versuch es noch einmal oder mach es von Hand:"
+ },
+ "hand1": {
+  "message": "Füge die Sprache hinzu und klicke auf den Stift daneben."
+ },
+ "hand2": {
+  "message": "Klicke auf „Datei hochladen“ und dann auf „Mit Zeitangaben“."
+ },
+ "hand3": {
+  "message": "Wähle deine .ytt-Datei."
+ },
+ "hand4": {
+  "message": "Klicke auf „Veröffentlichen“."
+ },
+ "videoLanguageTitle": {
+  "message": "Zuerst: die Sprache des Videos"
+ },
+ "videoLanguageText": {
+  "message": "YouTube fragt, welche Sprache im Video gesprochen wird. Wähle sie auf der Seite und drücke auf Bestätigen, dann mache ich weiter."
+ },
+ "sayLanguage": {
+  "message": "Sprache wird gesucht…"
+ },
+ "sayOpen": {
+  "message": "Editor wird geöffnet…"
+ },
+ "sayFile": {
+  "message": "Datei wird übergeben…"
+ },
+ "sayWait": {
+  "message": "Fertig. Jetzt fehlt nur dein Klick auf Veröffentlichen."
+ },
+ "sayDraft": {
+  "message": "Wird als Entwurf gespeichert…"
+ },
+ "sayPublish": {
+  "message": "Wird veröffentlicht…"
+ },
+ "skipped": {
+  "message": "So gelassen, wie es war"
+ },
+ "checkTitle": {
+  "message": "Schau es an und drücke auf Veröffentlichen"
+ },
+ "checkText": {
+  "message": "Die Vorschau hier hat keine Farben. Das ist normal: Man sieht sie im Video selbst. Ändere den Text hier nicht, sonst gehen die Farben verloren."
+ },
+ "done": {
+  "message": "Ist auf YouTube"
+ },
+ "closed": {
+  "message": "Ohne Veröffentlichen geschlossen"
+ },
+ "doneDraft": {
+  "message": "Als Entwurf gespeichert"
+ },
+ "stopped": {
+  "message": "Gestoppt"
+ },
+ "failed": {
+  "message": "Das hat nicht geklappt"
+ },
+ "allOne": {
+  "message": "Deine Untertitel sind da!"
+ },
+ "allMany": {
+  "message": "Alle $WHAT$ Sprachen sind da!",
+  "placeholders": {
+   "what": {
+    "content": "$1"
+   }
+  }
+ },
+ "afterDraft": {
+  "message": "Niemand sieht sie, bis du bei jedem auf Veröffentlichen drückst."
+ },
+ "afterPublish": {
+  "message": "Öffne das Video und schalte die Untertitel ein, dann siehst du die Farben. Das kann ein paar Minuten dauern."
+ },
+ "popTitle": {
+  "message": "Farbige Untertitel, direkt zu YouTube"
+ },
+ "pop1": {
+  "message": "Klicke in ColorSubs auf Exportieren und wähle Für YouTube."
+ },
+ "pop2": {
+  "message": "Öffne in YouTube Studio die Seite „Untertitel“ deines Videos."
+ },
+ "pop3": {
+  "message": "Klicke unten rechts auf Untertitel hinzufügen und zieh deine Dateien hinein."
+ },
+ "popButton": {
+  "message": "YouTube Studio öffnen"
+ },
+ "popPrivate": {
+  "message": "Privat: Nichts wird gespeichert, gezählt oder verschickt. Nicht von YouTube gemacht."
+ },
+ "titles": {
+  "message": "Titel und Beschreibungen"
+ },
+ "titlesHint": {
+  "message": "Für Titel hat YouTube keine Entwürfe. Ist dein Video öffentlich, sieht sie sofort jeder."
+ },
+ "titlesGo": {
+  "message": "$WHAT$ Titel zu YouTube bringen",
+  "placeholders": {
+   "what": {
+    "content": "$1"
+   }
+  }
+ },
+ "titlesGoOne": {
+  "message": "Titel zu YouTube bringen"
+ },
+ "titlesHaveTitle": {
+  "message": "Manche Sprachen haben schon einen Titel"
+ },
+ "titlesHaveText": {
+  "message": "Durch die neuen ersetzen? Dein eigener Titel in der Sprache des Videos bleibt immer."
+ },
+ "titleOriginal": {
+  "message": "Dein eigener Titel bleibt"
+ },
+ "titlesDoneOne": {
+  "message": "Der Titel ist da!"
+ },
+ "titlesDone": {
+  "message": "Alle $WHAT$ Titel sind da!",
+  "placeholders": {
+   "what": {
+    "content": "$1"
+   }
+  }
+ },
+ "titlesAfter": {
+  "message": "Wer YouTube in diesen Sprachen benutzt, sieht sie."
+ },
+ "titleRefusedTitle": {
+  "message": "YouTube hat einen Titel nicht genommen"
+ },
+ "titleRefusedText": {
+  "message": "Vielleicht ist er in dieser Sprache zu lang. Ändere ihn in ColorSubs und schick ihn noch einmal."
+ },
+ "titleLostText": {
+  "message": "Vielleicht ist YouTube langsam oder die Seite hat sich geändert. Versuch es noch einmal oder kopiere sie aus der Datei „Titles and descriptions“ von ColorSubs."
+ }
+}

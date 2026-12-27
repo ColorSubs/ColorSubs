@@ -1,0 +1,1875 @@
+# ColorSubs in Icelandic. An English text, and under it = and the translation. {0} stands for anything, {#0} for a number.
+- Dash
+= - Strik
++ Add a name
+= + Bæta við nafni
++ Add line
+= + Ný lína
++ Add line makes a new subtitle where the video is now.
+= + Ný lína býr til nýjan texta þar sem myndbandið er núna.
++ New style
+= + Nýr stíll
++ Save this look
+= + Vista þetta útlit
+A color for each person, and their names when I know the voice
+= Litur fyrir hverja manneskju, og nafnið þegar ég þekki röddina
+A color now goes only to this subtitle.
+= Litur fer núna bara á þennan texta.
+A color now goes to every subtitle with the same color.
+= Litur fer núna á alla texta með sama lit.
+A computer translation has mistakes, most of all in small languages.
+= Tölvuþýðing hefur villur, sérstaklega í litlum tungumálum.
+A computer translation has mistakes, so read it through.
+= Tölvuþýðing hefur villur, svo lestu hana yfir.
+A language you use for the first time also downloads its word timing model: 0.4 GB for English, French, German, Spanish and Italian, 3.9 GB for Norwegian, about 1.3 GB for others.
+= Tungumál sem þú notar í fyrsta sinn sækir líka líkan fyrir tíma orðanna: 0.4 GB fyrir ensku, frönsku, þýsku, spænsku og ítölsku, 3.9 GB fyrir norsku og um 1.3 GB fyrir önnur.
+A look for each person.
+= Útlit fyrir hverja manneskju.
+A new line lasts
+= Ný lína varir í
+A new name, and a new start
+= Nýtt nafn og ný byrjun
+A new version is ready
+= Ný útgáfa er tilbúin
+A preset with one color per person.
+= Útlit með einum lit á mann.
+A saved look.
+= Vistað útlit.
+A subtitle editor for YouTube, with colors, glow and effects that show on the video itself.
+= Textaritill fyrir YouTube, með litum, ljóma og áhrifum sem sjást á myndbandinu sjálfu.
+AAAAAH!
+= AAAAAH!
+About
+= Um forritið
+About a minute left.
+= Um ein mínúta eftir.
+Add
+= Bæta við
+Add a subtitle at the playhead (Ctrl+Enter)
+= Bæta við texta þar sem þú ert núna (Ctrl+Enter)
+After Magic, click a subtitle and a color: everything that person says gets it.
+= Eftir Töfra smellirðu á texta og lit: allt sem sú manneskja segir fær litinn.
+Afterwards it asks you about the words it wasn't sure of.
+= Á eftir spyr það þig um orðin sem það var ekki visst um.
+ALL CAPS
+= HÁSTAFIR
+ALL CAPS, for the selected words or subtitles.
+= HÁSTAFIR fyrir valin orð eða texta.
+All in this color
+= Allir með þennan lit
+All languages, in a folder
+= Öll tungumál, í möppu
+All your subtitles are in this list.
+= Allir textarnir þínir eru í þessum lista.
+Also while I type, like "Blitz: Hello"
+= Líka á meðan ég skrifa, eins og "Blitz: Halló"
+Animations are turned off in Windows on this PC.
+= Slökkt er á hreyfingum í Windows á þessari tölvu.
+Any other sound.
+= Hvaða annað hljóð sem er.
+App and files
+= Forrit og skrár
+around every line ♪
+= kringum hverja línu ♪
+Around the line ♪
+= Kringum línuna ♪
+Around the selected words
+= Kringum valin orð
+At the cursor
+= Við bendilinn
+At the top of the video
+= Efst á myndbandinu
+Back
+= Til baka
+Back 1 second (Alt+Left)
+= 1 sekúndu til baka (Alt+Vinstri)
+Back to normal
+= Aftur í venjulegt
+Back to the list
+= Aftur í listann
+Badges
+= Merki
+Badges: the ones you have, and the ones you can still get
+= Merki: þau sem þú átt og þau sem þú getur enn fengið
+Bang!
+= Bang!
+Before
+= Áður
+Bevel
+= Upphleypt
+Bigger (Ctrl and +).
+= Stærra (Ctrl og +).
+Blend from the text color to a second color
+= Blanda frá textalitnum yfir í annan lit
+Bold (Ctrl+B)
+= Feitletrað (Ctrl+B)
+Both (recommended)
+= Bæði (mælt með)
+Both languages
+= Bæði tungumálin
+Both languages are on the video now, and in the files you export.
+= Bæði tungumálin eru núna á myndbandinu og í skránum sem þú flytur út.
+Box
+= Kassi
+Buttons and marks
+= Hnappar og merkingar
+Buttons blend into
+= Hnappar renna yfir í
+Cancel
+= Hætta við
+Change
+= Breyta
+Change smoothly from the text color to another color while the line is on screen
+= Skipta mjúklega úr textalitnum í annan lit á meðan línan er á skjánum
+Change the text
+= Breyttu textanum
+Check
+= Athuga
+Check 50 marked words
+= Athugaðu 50 merkt orð
+Check now
+= Athuga núna
+Check the times
+= Athugaðu tímana
+Check the words, then press play.
+= Athugaðu orðin og ýttu svo á spila.
+Check them
+= Athuga þau
+Choose
+= Velja
+Choose a video first
+= Veldu fyrst myndband
+Choose another one.
+= Veldu annað.
+Choose file
+= Velja skrá
+Choose folder
+= Velja möppu
+Choose how each person looks.
+= Veldu hvernig hver manneskja lítur út.
+Choose videos
+= Velja myndbönd
+Choose your music video first
+= Veldu fyrst tónlistarmyndbandið þitt
+Clean up at the end, like the Fix button
+= Taka til í lokin, eins og hnappurinn Laga
+Clear
+= Hreinsa
+Click a marked word to see what they heard, and choose the right one.
+= Smelltu á merkt orð til að sjá hvað þau heyrðu og veldu það rétta.
+Click a name to see its page.
+= Smelltu á nafn til að sjá síðuna.
+Click Add language, then Add, Upload file and With timing, and choose the file of that language.
+= Smelltu á Add language, svo á Add, Upload file og With timing, og veldu skrána fyrir það tungumál.
+Click again for normal letters (Ctrl+Shift+U).
+= Smelltu aftur fyrir venjulega stafi (Ctrl+Shift+U).
+Click again to take it away.
+= Smelltu aftur til að taka það burt.
+Click another word to change it, or drag it on the timeline.
+= Smelltu á annað orð til að breyta því, eða dragðu það á tímalínunni.
+Click Export and then For YouTube.
+= Smelltu á Flytja út og svo Fyrir YouTube.
+Click it to play, or drag a subtitle to move it.
+= Smelltu til að spila, eða dragðu texta til að færa hann.
+Click Load video, or drop the file on the window.
+= Smelltu á Opna myndband, eða slepptu skránni á gluggann.
+Click one to change it.
+= Smelltu á einn til að breyta honum.
+Click the subtitle with the right mouse button and choose Listen again.
+= Smelltu á textann með hægri músarhnappi og veldu Hlusta aftur.
+Click to see them
+= Smelltu til að sjá þau
+Close
+= Loka
+Close (Esc)
+= Loka (Esc)
+Close tiny gaps
+= Loka örlitlum bilum
+Codes
+= Kóðar
+Color and see-through level of the box behind the text
+= Litur og gegnsæi kassans á bak við textann
+Color change to
+= Litur breytist í
+Color of the glow, shadow or bevel
+= Litur ljómans, skuggans eða upphleypingar
+Color of the light
+= Litur ljóssins
+Color of the selected words.
+= Litur valinna orða.
+Color of the word effect
+= Litur orðaáhrifanna
+Colors
+= Litir
+Colors, effects and times stay.
+= Litir, áhrif og tímar haldast.
+Const-me only
+= Bara Const-me
+Const-me's Whisper can't find it out by itself.
+= Whisper frá Const-me getur ekki fundið það sjálft.
+Const-me's Whisper writes the words on your graphics card.
+= Whisper frá Const-me skrifar orðin á skjákortinu þínu.
+Copy it, and pass it on.
+= Afritaðu hana og láttu hana ganga.
+Copy my idea
+= Afrita hugmyndina
+Copy the report
+= Afrita skýrsluna
+Copy the selected lines right after themselves (Ctrl+D)
+= Afrita valdar línur strax á eftir þeim (Ctrl+D)
+Counting
+= Tel
+Create and change styles
+= Búa til og breyta stílum
+Dashes taken away.
+= Strikin tekin burt.
+Delete
+= Eyða
+Delete the selected lines (Delete)
+= Eyða völdum línum (Delete)
+Delete this preset
+= Eyða þessu útliti
+Detective
+= Spæjari
+Did it hear something wrong?
+= Heyrði það eitthvað vitlaust?
+Do it again, and it listens in another way.
+= Gerðu það aftur, og það hlustar á annan hátt.
+Done
+= Búið
+Double-click for the normal size.
+= Tvísmelltu fyrir venjulega stærð.
+Double-click to see everything.
+= Tvísmelltu til að sjá allt.
+Download and start
+= Sækja og byrja
+Download and translate
+= Sækja og þýða
+Drag it to move it, and drag its ends to make it longer or shorter.
+= Dragðu hann til að færa hann, og dragðu endana til að lengja eða stytta.
+Drag the bright part to scroll, and its ends to zoom.
+= Dragðu ljósa hlutann til að fletta, og endana til að þysja.
+Drag to make the timeline higher.
+= Dragðu til að gera tímalínuna hærri.
+Drag to make the video bigger or smaller.
+= Dragðu til að gera myndbandið stærra eða minna.
+More colors
+= Fleiri litir
+Color Crew
+= Color Crew
+Duplicate
+= Tvöfalda
+Edit styles
+= Breyta stílum
+Edit those in the code box.
+= Breyttu þeim í kóðareitnum.
+End this line at the playhead (F8)
+= Enda þessa línu þar sem þú ert núna (F8)
+Engine
+= Vél
+Every block is a subtitle.
+= Hver kubbur er texti.
+Every word lights up when it is sung
+= Hvert orð lýsist upp þegar það er sungið
+Everything is checked!
+= Allt er athugað!
+Everything looks good.
+= Allt lítur vel út.
+Everything runs on your own PC.
+= Allt keyrir á þinni eigin tölvu.
+Export
+= Flytja út
+Export a file for YouTube
+= Flyttu út skrá fyrir YouTube
+Fade
+= Dofna
+Fade in and out
+= Birtast og hverfa mjúklega
+Fastest, and needs no Python.
+= Hraðast, og þarf ekki Python.
+Files and new lines
+= Skrár og nýjar línur
+Files for YouTube, with your colors (.ytt)
+= Skrár fyrir YouTube, með litunum þínum (.ytt)
+Files to open here again (.ass)
+= Skrár til að opna aftur hér (.ass)
+Find
+= Finna
+Find and repair everything that is wrong: overlaps, short and empty ones, long rows, spaces and words
+= Finna og laga allt sem er að: texta sem skarast, stutta og tóma, langar raðir, bil og orð
+Find out by itself
+= Finna það sjálft
+Find out by itself how many people there are
+= Finna sjálft hversu margir tala
+Find out who is talking in my subtitles
+= Finna hver talar í textunum mínum
+Find words in all subtitles, and replace them (Ctrl+F)
+= Finna orð í öllum textum og skipta þeim út (Ctrl+F)
+Find words that are written wrong
+= Finna orð sem eru vitlaust skrifuð
+Finds door slams, laughs and other sounds in the whole video by itself
+= Finnur hurðarskelli, hlátur og önnur hljóð í öllu myndbandinu
+First song
+= Fyrsta lagið
+First steps
+= Fyrstu skrefin
+Fix
+= Laga
+Fix finds everything that is wrong, like subtitles that overlap, blink away or are empty, and repairs it with one click.
+= Laga finnur allt sem er að, eins og texta sem skarast, blikka burt eða eru tómir, og lagar það með einum smelli.
+For a music video, click Song: it lights up each word when it is sung.
+= Fyrir tónlistarmyndband smellirðu á Lag: hvert orð lýsist upp þegar það er sungið.
+For music videos: writes the words, lights each one up when it is sung, and puts ♪ around the lines
+= Fyrir tónlistarmyndbönd: skrifar textann, lýsir upp hvert orð þegar það er sungið og setur ♪ kringum línurnar
+For one video or a whole folder.
+= Fyrir eitt myndband eða heila möppu.
+For some more, hold Ctrl and click them in the list.
+= Til að velja fleiri heldurðu Ctrl inni og smellir á þá í listanum.
+For YouTube
+= Fyrir YouTube
+Forward 1 second (Alt+Right)
+= 1 sekúndu áfram (Alt+Hægri)
+Full screen (F11)
+= Allur skjárinn (F11)
+Get it back
+= Fá hana aftur
+Get yourself a snack, and come back when it's done.
+= Náðu þér í snarl og komdu aftur þegar þetta er búið.
+Getting the sound out of the video
+= Næ hljóðinu úr myndbandinu
+Getting this file ready
+= Geri skrána tilbúna
+Give 5 people a name and a look
+= Gefðu 5 manns nafn og útlit
+Give a subtitle the look you want, and save it here for all your videos.
+= Gefðu texta útlitið sem þú vilt og vistaðu það hér fyrir öll myndböndin þín.
+Give each person their own color
+= Gefa hverri manneskju sinn eigin lit
+Give each speaker their own.
+= Gefðu hverjum sitt.
+Give every letter its own color
+= Gefa hverjum staf sinn eigin lit
+Give it a look
+= Gefðu honum útlit
+Glow
+= Ljómi
+Glow and motion
+= Ljómi og hreyfing
+Go back to the color of the style
+= Aftur í lit stílsins
+Go on with something you saved
+= Haltu áfram með eitthvað sem þú vistaðir
+Go to the next one
+= Fara á næsta
+Good ears
+= Góð eyru
+Good for shouting.
+= Gott fyrir öskur.
+Good!
+= Gott!
+Gradient
+= Litablanda
+Grow
+= Stækka
+Hard shadow
+= Harður skuggi
+Have fun!
+= Góða skemmtun!
+Hear it here too?
+= Heyra það hér líka?
+Hear the word again
+= Heyra orðið aftur
+Here you write what the selected subtitle says.
+= Hér skrifarðu það sem valinn texti segir.
+Hi!
+= Hæ!
+Hold Shift to swap two people in the whole file.
+= Haltu Shift inni til að skipta á tveimur manneskjum í allri skránni.
+Hours:minutes:seconds.
+= Klukkustundir:mínútur:sekúndur.
+How long the line stays on screen
+= Hversu lengi línan er á skjánum
+How many
+= Hversu margir
+I have an idea
+= Ég er með hugmynd
+I hear one person.
+= Ég heyri eina manneskju.
+Ideas
+= Hugmyndir
+If it is not, just type the right one.
+= Ef það er það ekki, skrifaðu þá rétta orðið.
+If the app ever closes before you saved, it asks if you want your work back.
+= Ef forritið lokast áður en þú vistaðir spyr það hvort þú viljir fá vinnuna þína aftur.
+In YouTube Studio, open Subtitles and pick your video.
+= Í YouTube Studio opnarðu Subtitles og velur myndbandið þitt.
+In YouTube Studio, open Subtitles, choose your video, click Add and Upload file, and pick With timing.
+= Í YouTube Studio opnarðu Subtitles, velur myndbandið þitt, smellir á Add og Upload file og velur With timing.
+Installation
+= Uppsetning
+Is it still wrong?
+= Er það enn vitlaust?
+It can also make all languages at once and put them in a folder.
+= Það getur líka gert öll tungumál í einu og sett þau í möppu.
+It can hear some words wrong, so read them once.
+= Það getur heyrt sum orð vitlaust, svo lestu þau einu sinni yfir.
+It can hear something wrong, so look through them.
+= Það getur heyrt eitthvað vitlaust, svo líttu yfir þetta.
+It closes for a moment and opens again.
+= Það lokast í smástund og opnast aftur.
+It goes away from My presets.
+= Það hverfur úr Mín útlit.
+It is a new file, because the other one was saved after that.
+= Þetta er ný skrá, því hin var vistuð eftir það.
+It is right, remember it
+= Það er rétt, mundu það
+It keeps the colors, the font and the effects of the selected subtitle.
+= Það geymir liti, letur og áhrif valins texta.
+It makes finished subtitles by itself: the words, a color for each person, songs with ♪, screaming in ALL CAPS, and sounds like [door slams].
+= Það býr til tilbúna texta alveg sjálft: orðin, lit fyrir hverja manneskju, lög með ♪, öskur með HÁSTÖFUM og hljóð eins og [door slams].
+It may be damaged, or not a video at all.
+= Hún er kannski skemmd, eða alls ekki myndband.
+It plays in YouTube's own player, and your subtitles run right next to it.
+= Það spilast í spilara YouTube og textarnir þínir eru rétt við hliðina.
+It should look like https://youtu.be/ and then 11 letters.
+= Hann á að líta út eins og https://youtu.be/ og svo 11 stafir.
+It takes about as long as the video itself, on top of the rest.
+= Það tekur um það bil jafn langan tíma og myndbandið, ofan á hitt.
+It takes about two minutes.
+= Það tekur um tvær mínútur.
+It works for one video or a whole folder.
+= Það virkar fyrir eitt myndband eða heila möppu.
+It works on your own PC, and nothing is sent anywhere.
+= Það keyrir á þinni eigin tölvu og ekkert er sent neitt.
+It works on your own PC, and your text isn't sent to anyone.
+= Það keyrir á þinni eigin tölvu og textinn þinn er ekki sendur neinum.
+It works on your own PC, so many languages take a while.
+= Það keyrir á þinni eigin tölvu, svo mörg tungumál taka smástund.
+It works on your own PC.
+= Það keyrir á þinni eigin tölvu.
+Italic (Ctrl+I)
+= Skáletrað (Ctrl+I)
+It's right
+= Það er rétt
+Karaoke
+= Karaoke
+Keep short ones on screen for
+= Hafa stutta á skjánum í
+Language
+= Tungumál
+Language of the song
+= Tungumál lagsins
+Language of the subtitles
+= Tungumál textanna
+Later
+= Seinna
+Leave this off if your program shows codes like <font> in the text.
+= Hafðu slökkt á þessu ef forritið þitt sýnir kóða eins og <font> í textanum.
+Legend
+= Goðsögn
+Let Magic do 3 videos in a row
+= Láttu Töfra gera 3 myndbönd í röð
+Let Magic find a looong word
+= Láttu Töfra finna laaangt orð
+Let Magic find a scream
+= Láttu Töfra finna öskur
+Let Magic find a whisper
+= Láttu Töfra finna hvísl
+Let the app fix it
+= Láta forritið laga það
+Let's go!
+= Af stað!
+Let's make some subtitles
+= Búum til texta
+Light up each word as it is said
+= Lýsa upp hvert orð þegar það er sagt
+Line length
+= Lengd línu
+Lines without a name belong to the name before them
+= Línur án nafns tilheyra nafninu á undan
+Linked
+= Tengt
+Listen
+= Hlusta
+Listen for sounds
+= Hlusta eftir hljóðum
+Listen to my video and add them all
+= Hlusta á myndbandið mitt og bæta þeim öllum við
+Listening a second time, to find words that may be wrong
+= Hlusta í annað sinn til að finna orð sem gætu verið vitlaus
+Load or drop a video here to see your subtitles on it
+= Opnaðu eða slepptu myndbandi hér til að sjá textana þína á því
+Load video
+= Opna myndband
+Load your video
+= Opnaðu myndbandið þitt
+Load your video to time subtitles against it
+= Opnaðu myndbandið þitt til að stilla tímana eftir því
+Long, two rows
+= Löng, tvær raðir
+Look
+= Útlit
+Look for a new version
+= Leita að nýrri útgáfu
+Look for a new version when the app starts
+= Leita að nýrri útgáfu þegar forritið opnast
+Look through them, and Ctrl+Z takes them all away.
+= Líttu yfir þau, og Ctrl+Z tekur þau öll burt.
+Looong
+= Laaangt
+Looong words, like NOOOOO
+= Laaang orð, eins og NEEEEI
+Lyrics for a song
+= Texti fyrir lag
+Make 10 000 subtitles
+= Búðu til 10 000 texta
+Make 100 subtitles
+= Búðu til 100 texta
+Make 1000 subtitles
+= Búðu til 1000 texta
+Make a copy
+= Gera afrit
+Make a file for YouTube or an SRT file
+= Búa til skrá fyrir YouTube eða SRT-skrá
+Make my song
+= Gera lagið mitt
+Make my subtitles
+= Gera textana mína
+Make my subtitles: the words, the people, the songs, the screaming and the sounds, all by itself.
+= Gera textana mína: orðin, fólkið, lögin, öskrin og hljóðin, alveg sjálft.
+Make the subtitles of 10 songs
+= Gerðu textana við 10 lög
+Make the subtitles of a song
+= Gerðu textana við lag
+Make the text jump around
+= Láta textann hoppa um
+Marathon
+= Maraþon
+Mini player: a small video that stays on top of your other windows
+= Smáspilari: lítið myndband sem er alltaf ofan á hinum gluggunum þínum
+Name
+= Nafn
+Names
+= Nöfn
+Names gives each person a look.
+= Nöfn gefur hverri manneskju útlit.
+Names often are not, so look at each one.
+= Nöfn eru það oft ekki, svo skoðaðu hvert og eitt.
+New
+= Nýtt
+New files start with
+= Nýjar skrár byrja með
+New in this version
+= Nýtt í þessari útgáfu
+Next
+= Næsta
+Nice to see you again!
+= Gaman að sjá þig aftur!
+Nice!
+= Flott!
+Night owl
+= Næturugla
+No karaoke
+= Ekkert karaoke
+No mistakes found.
+= Engar villur fundust.
+None
+= Ekkert
+Normal subtitles
+= Venjulegir textar
+Normal, one row
+= Venjuleg, ein röð
+Not found
+= Fannst ekki
+Not now
+= Ekki núna
+Notes
+= Nótur
+nothing
+= ekkert
+Nothing is sent by itself.
+= Ekkert er sent af sjálfu sér.
+Nothing was changed.
+= Engu var breytt.
+On air
+= Í loftinu
+On the selected subtitle
+= Á valinn texta
+One is secret.
+= Eitt er leyndarmál.
+Only this one
+= Bara þessi
+Only want some?
+= Viltu bara suma?
+Opacity
+= Þéttleiki
+Open
+= Opna
+Open .ass, .srt, .vtt, .sbv, .ytt or .txt (Ctrl+O)
+= Opna .ass, .srt, .vtt, .sbv, .ytt eða .txt (Ctrl+O)
+Open folder
+= Opna möppu
+Open my last file when the app starts
+= Opna síðustu skrána mína þegar forritið opnast
+Open my subtitles
+= Opna textana mína
+Or choose more yourself
+= Eða veldu meira sjálf(ur)
+Or click one, to put it where the video is now:
+= Eða smelltu á eitt til að setja það þar sem myndbandið er núna:
+Or did they say
+= Eða sögðu þau
+Or play a YouTube link
+= Eða spilaðu YouTube-tengil
+Or write them yourself
+= Eða skrifaðu þá sjálf(ur)
+Other languages
+= Önnur tungumál
+Panels slide in and colors change softly
+= Gluggar renna inn og litir breytast mjúklega
+Paste the link of a video.
+= Límdu tengil á myndband.
+Pick a color once
+= Veldu lit einu sinni
+Pick a video, and the app writes everything by itself
+= Veldu myndband, og forritið skrifar allt sjálft
+Pick a word that another whisper heard
+= Veldu orð sem annar whisper heyrði
+Pick one, you can always change your mind.
+= Veldu eitt, þú getur alltaf skipt um skoðun.
+Pick the language.
+= Veldu tungumálið.
+Pick the right word
+= Veldu rétta orðið
+Play
+= Spila
+Play a part where this person talks
+= Spila hluta þar sem þessi manneskja talar
+Play a YouTube link
+= Spila YouTube-tengil
+Play a YouTube link in the editor
+= Spilaðu YouTube-tengil í ritlinum
+Play a YouTube link next to your subtitles.
+= Spila YouTube-tengil við hliðina á textunum þínum.
+Play line
+= Spila línu
+Play only the selected subtitle (Ctrl+L)
+= Spila bara valinn texta (Ctrl+L)
+Play or pause (Ctrl+Space)
+= Spila eða gera hlé (Ctrl+Bil)
+Play somebody, write the name, and choose the look.
+= Spilaðu einhvern, skrifaðu nafnið og veldu útlitið.
+Point at one to see its effect, click to use it
+= Bentu á eitt til að sjá áhrifin, smelltu til að nota það
+Position
+= Staða
+Presets
+= Útlit
+Presets are ready-made looks with effects.
+= Hér eru tilbúin útlit með áhrifum.
+Press Ctrl+Z to bring them back.
+= Ýttu á Ctrl+Z til að fá þau aftur.
+Press Names to say who they are, and I know their voices next time.
+= Ýttu á Nöfn til að segja hver þau eru, og ég þekki raddirnar næst.
+Press play and look.
+= Ýttu á spila og horfðu.
+Press play!
+= Ýttu á spila!
+Press Save to keep it.
+= Ýttu á Vista til að halda því.
+Press the magic button
+= Ýttu á töfrahnappinn
+Pull the edge under the video up to get it back.
+= Dragðu brúnina undir myndbandinu upp til að fá hann aftur.
+Put 10 sound words in one file
+= Settu 10 hljóðorð í eina skrá
+Put a - in front of the selected subtitles, to show that another person starts talking.
+= Setja - fyrir framan valda texta til að sýna að önnur manneskja byrjar að tala.
+Put a - in front when another person starts talking
+= Setja - fyrir framan þegar önnur manneskja byrjar að tala
+Put it in a new file, so this one stays as it is
+= Setja það í nýja skrá, svo þessi haldist eins
+Put it on YouTube
+= Settu það á YouTube
+Make dark karaoke words easier to read
+= Gera dökk karaoke-orð læsilegri
+Put long ones in two rows
+= Setja langa í tvær raðir
+Put music notes on the selected subtitles, around selected words, or at the cursor
+= Setja nótur á valda texta, kringum valin orð eða við bendilinn
+Put the app in another folder.
+= Setja forritið í aðra möppu.
+Put the subtitles into another language, with their colors and times
+= Setja textana yfir á annað tungumál, með litum og tímum
+Put the text colors in the SRT file
+= Setja textalitina í SRT-skrána
+Put them in this folder
+= Setja þær í þessa möppu
+Quality
+= Gæði
+Ready-made looks for the selected subtitles
+= Tilbúin útlit fyrir valda texta
+Red, green and blue copies slide together at the start and apart at the end
+= Rauð, græn og blá afrit renna saman í byrjun og í sundur í lokin
+Redo (Ctrl+Y)
+= Endurtaka (Ctrl+Y)
+Remove colors and formatting from the selection
+= Taka liti og snið af því sem er valið
+Repair spaces, and "i" that should be "I"
+= Laga bil, og "i" sem á að vera "I"
+Replace
+= Skipta út
+Replace all
+= Skipta öllu út
+Replace it in every subtitle
+= Skipta því út í öllum textum
+Replace the lines I have now (Undo brings them back)
+= Skipta út línunum sem ég er með núna (Afturkalla nær í þær)
+Replace this one and go to the next
+= Skipta þessu út og fara á næsta
+Report a bug
+= Tilkynna villu
+Reset
+= Núllstilla
+Reveal or highlight words one after another
+= Sýna eða lýsa upp orð hvert á eftir öðru
+RGB split
+= RGB-klofningur
+Run the setup file to install it.
+= Opnaðu uppsetningarskrána til að setja það upp.
+Same capital letters
+= Sömu hástafir
+Save
+= Vista
+Save a file after midnight
+= Vistaðu skrá eftir miðnætti
+Save as a file
+= Vista sem skrá
+Save in
+= Vista í
+Save in the format shown on the right (Ctrl+S)
+= Vista á sniðinu til hægri (Ctrl+S)
+Save keeps everything, so you can go on tomorrow.
+= Vista geymir allt, svo þú getur haldið áfram á morgun.
+Save styles
+= Vista stíla
+Save subtitles
+= Vista texta
+Save the look of the selected subtitle as a preset
+= Vista útlit valins texta
+Save this look
+= Vista þetta útlit
+Save your first subtitle file
+= Vistaðu fyrstu textaskrána þína
+Save your work
+= Vistaðu vinnuna þína
+Screaming in ALL CAPS, and it shakes
+= Öskur með HÁSTÖFUM, og þau hristast
+Scroll the mouse wheel to nudge by 0.1 s.
+= Snúðu músarhjólinu til að færa um 0.1 s.
+second try
+= önnur tilraun
+Seconds
+= Lengd (s)
+Secret
+= Leyndarmál
+Select a line, hold Shift and click the right one.
+= Veldu línu, haltu Shift inni og smelltu á þann rétta.
+Select a word and click a color, and only that word gets it.
+= Veldu orð og smelltu á lit, og bara það orð fær hann.
+Select lines, then click the color of who is talking.
+= Veldu línur og smelltu svo á lit þess sem talar.
+Selected text
+= Valinn texti
+Set
+= Hér
+Settings
+= Stillingar
+Settings (Ctrl+,)
+= Stillingar (Ctrl+,)
+Shake
+= Hrista
+Shake strength
+= Styrkur hristings
+Shhh
+= Uss
+Short, about 4 words (good for karaoke)
+= Stutt, um 4 orð (gott fyrir karaoke)
+Show a box
+= Sýna kassa
+Show a box behind the text
+= Sýna kassa á bak við textann
+Show both languages on the video, and on YouTube too
+= Sýna bæði tungumálin á myndbandinu, og líka á YouTube
+Show it with pictures
+= Sýna það með myndum
+Show me around
+= Sýndu mér allt
+Show the Advanced Sub Station Alpha codes
+= Sýna kóða Advanced Sub Station Alpha
+Show the colored line at the top
+= Sýna litaröndina efst
+Show the sound of the video on the timeline
+= Sýna hljóð myndbandsins á tímalínunni
+Show the start page when the app starts
+= Sýna upphafssíðuna þegar forritið opnast
+Show the text from before the translation next to it
+= Sýna textann frá því fyrir þýðinguna við hliðina
+Show the tutorial
+= Sýna leiðsögnina
+Show the tutorial (F1)
+= Sýna leiðsögnina (F1)
+Show the whole video (Ctrl+0)
+= Sýna allt myndbandið (Ctrl+0)
+Show this page when the app starts
+= Sýna þessa síðu þegar forritið opnast
+Side by side
+= Hlið við hlið
+Smaller (Ctrl and -).
+= Minna (Ctrl og -).
+So that "cat" isn't found in "catch"
+= Svo að "sól" finnist ekki í "sólin"
+So that "Hello" and "hello" are different
+= Svo að "Draumur" og "draumur" séu ekki eins
+Soft shadow
+= Mjúkur skuggi
+Something doesn't work?
+= Virkar eitthvað ekki?
+Something went wrong
+= Eitthvað fór úrskeiðis
+Song
+= Lag
+Songs with ♪ and words that light up
+= Lög með ♪ og orðum sem lýsast upp
+Sound from
+= Hljóð úr
+Sound words writes things like [door slams], and can find them in your video by itself.
+= Hljóð skrifar hluti eins og [door slams] og getur fundið þá í myndbandinu þínu.
+Sounds like [door slams]
+= Hljóð eins og [door slams]
+Space on your drive
+= Pláss á drifinu þínu
+Speech files
+= Talskrár
+Speech to text
+= Tal í texta
+Speech to text can time them to the voice in your video.
+= Tal í texta getur stillt þau eftir röddinni í myndbandinu þínu.
+Speech to text can time them to the voice.
+= Tal í texta getur stillt þau eftir röddinni.
+Speech to text has all the choices for listening to a video.
+= Tal í texta hefur alla möguleika til að hlusta á myndband.
+Speech to text listens to this one.
+= Tal í texta hlustar á þetta.
+Spelling
+= Stafsetning
+Spelling finds wrong words.
+= Stafsetning finnur vitlaus orð.
+Start a new file (Ctrl+N)
+= Byrja á nýrri skrá (Ctrl+N)
+Start this line at the playhead (F7)
+= Byrja þessa línu þar sem þú ert núna (F7)
+Starting
+= Byrja
+Starting to listen for who is talking
+= Byrja að hlusta eftir því hver talar
+Stopped.
+= Stöðvað.
+Stopping
+= Stöðva
+Strength
+= Styrkur
+Styles
+= Stílar
+Subtitle machine
+= Textavél
+Subtitles for a video
+= Textar við myndband
+Subtitles that use it stay as they are.
+= Textar sem nota það haldast eins.
+Take overlaps away
+= Laga texta sem skarast
+Take the names out of the text
+= Taka nöfnin úr textanum
+Take the notes away
+= Taka nóturnar burt
+Tell me when I earn one
+= Láttu mig vita þegar ég fæ eitt
+Tell us!
+= Segðu okkur!
+Text
+= Texti
+Text and times, for most programs (.srt)
+= Texti og tímar, fyrir flest forrit (.srt)
+Text color
+= Textalitur
+Text size.
+= Textastærð.
+Thanks to
+= Takk til
+That is where another person starts talking.
+= Þar byrjar önnur manneskja að tala.
+That's all!
+= Þetta er allt!
+The app is called ColorSubs now.
+= Forritið heitir núna ColorSubs.
+The app listens to this subtitle again, in another way, and writes it new
+= Forritið hlustar aftur á þennan texta, á annan hátt, og skrifar hann upp á nýtt
+The app listens when each word is sung.
+= Forritið hlustar eftir því hvenær hvert orð er sungið.
+The app remembers it for all your videos.
+= Forritið man það fyrir öll myndböndin þín.
+The app remembers the voices and knows them again in your next videos.
+= Forritið man raddirnar og þekkir þær aftur í næstu myndböndum.
+The app writes finished subtitles for the whole video.
+= Forritið skrifar tilbúna texta fyrir allt myndbandið.
+The app writes the words of the song and listens when each one is sung.
+= Forritið skrifar textann við lagið og hlustar eftir því hvenær hvert orð er sungið.
+The arrows on the right show the video on the whole screen.
+= Örvarnar til hægri sýna myndbandið á öllum skjánum.
+The big ones
+= Þau stóru
+The brackets come by themselves.
+= Hornklofarnir koma af sjálfu sér.
+The button next to the colors is for when you only want some.
+= Hnappurinn við hliðina á litunum er fyrir þegar þú vilt bara suma.
+The color of the subtitle shines around the video
+= Litur textans skín kringum myndbandið
+The color to change to
+= Liturinn sem breytist í
+The colored dots are for videos where many people talk: one color for each person.
+= Lituðu punktarnir eru fyrir myndbönd þar sem margir tala: einn litur á mann.
+The colors show on the video itself, not in Studio.
+= Litirnir sjást á myndbandinu sjálfu, ekki í Studio.
+The edges light up near the mouse
+= Brúnirnar lýsast upp nálægt músinni
+The file type used by Save
+= Skráargerðin sem Vista notar
+The first seven are YouTube's own fonts.
+= Fyrstu sjö eru letur YouTube.
+The first time it downloads what it needs.
+= Í fyrsta sinn sækir það það sem það þarf.
+The green button at the top updates whenever you want.
+= Græni hnappurinn efst uppfærir hvenær sem þú vilt.
+The last action didn't finish.
+= Síðasta aðgerðin kláraðist ekki.
+The light moves with the sound of the video
+= Ljósið hreyfist með hljóði myndbandsins
+The look I use now
+= Útlitið sem ég nota núna
+The marks are gone.
+= Merkingarnar eru farnar.
+The mouse wheel does it too.
+= Músarhjólið virkar líka.
+The name of another person
+= Nafn annarrar manneskju
+The names are out of the text, and the file still knows them.
+= Nöfnin eru farin úr textanum og skráin þekkir þau enn.
+The next one (Enter)
+= Næsta (Enter)
+The one before (Shift+Enter)
+= Það á undan (Shift+Enter)
+The ones below them are special letters that look like another font.
+= Þau fyrir neðan eru sérstakir stafir sem líta út eins og annað letur.
+The other one stays as it was.
+= Hin hélst eins og hún var.
+The preview and export handle them.
+= Forskoðun og útflutningur ráða við þá.
+The strip at the bottom is the whole video.
+= Röndin neðst er allt myndbandið.
+The style I use now
+= Stíllinn sem ég nota núna
+The subtitles you have now are replaced, and Ctrl+Z brings them back.
+= Textunum sem þú ert með núna er skipt út, og Ctrl+Z nær í þá aftur.
+The text box is hidden.
+= Textareiturinn er falinn.
+The text gets bigger in the first half second.
+= Textinn stækkar fyrstu hálfu sekúnduna.
+The two buttons at the bottom right write it down for you.
+= Hnapparnir tveir neðst til hægri skrifa það niður fyrir þig.
+The update didn't work
+= Uppfærslan virkaði ekki
+The video comes back by itself when you open the file again.
+= Myndbandið kemur aftur af sjálfu sér þegar þú opnar skrána aftur.
+The video plays here with your subtitles on it, so you see how they will look on YouTube.
+= Myndbandið spilast hér með textunum þínum, svo þú sérð hvernig þeir líta út á YouTube.
+The video shows them in this font.
+= Myndbandið sýnir þá með þessu letri.
+The waves show where somebody talks.
+= Bylgjurnar sýna hvar einhver talar.
+The whole video.
+= Allt myndbandið.
+The word is right.
+= Orðið er rétt.
+The words
+= Orðin
+The words, the people, the songs and the sounds,
+= Orðin, fólkið, lögin og hljóðin,
+Then show me these, so I can choose
+= Sýna mér svo þessa, svo ég geti valið
+There are 20 of them behind the star at the bottom right.
+= Þau eru 20 á bak við stjörnuna neðst til hægri.
+There is more to find: Find, music notes, the mini player, and new looks for the app behind the gear, like liquid glass.
+= Það er meira að finna: Finna, nótur, smáspilarann og ný útlit fyrir forritið á bak við tannhjólið, eins og fljótandi gler.
+There is no picture or sound in this file.
+= Það er engin mynd og ekkert hljóð í þessari skrá.
+There is nothing to fix!
+= Það er ekkert að laga!
+These names are in front of your subtitles.
+= Þessi nöfn eru fyrir framan textana þína.
+These people talk in your video.
+= Þetta fólk talar í myndbandinu þínu.
+They find more mistakes.
+= Þau finna fleiri villur.
+This app stands on free work of other people.
+= Þetta forrit byggir á ókeypis vinnu annarra.
+This copy isn't installed.
+= Þetta eintak er ekki uppsett.
+This file can't be opened
+= Ekki er hægt að opna þessa skrá
+This is a copy for the preview, because Windows can't play the video itself.
+= Þetta er afrit fyrir forskoðunina, því Windows getur ekki spilað myndbandið sjálft.
+This is a new file, so save it.
+= Þetta er ný skrá, svo vistaðu hana.
+This is the whole report
+= Þetta er öll skýrslan
+This isn't the link of a YouTube video.
+= Þetta er ekki tengill á YouTube-myndband.
+This line uses codes the buttons can't show, so edit it here.
+= Þessi lína notar kóða sem hnapparnir geta ekki sýnt, svo breyttu henni hér.
+This shows you how to make colored subtitles for YouTube.
+= Þetta sýnir þér hvernig þú gerir litaða texta fyrir YouTube.
+This turns them on only for this app.
+= Þetta kveikir bara á þeim fyrir þetta forrit.
+This video has more than one sound.
+= Þetta myndband hefur fleiri en eitt hljóð.
+Three big buttons, and off you go.
+= Þrír stórir hnappar, og af stað.
+Throw it away
+= Henda henni
+Throw out empty ones and doubles
+= Henda tómum og tvöföldum
+Time the words of my subtitles to the voice
+= Stilla orðin í textunum mínum eftir röddinni
+Tip: drag the subtitle on the video to put it anywhere
+= Ráð: dragðu textann á myndbandinu til að setja hann hvert sem er
+To hear this one in the preview, the app makes a small copy first.
+= Til að heyra þetta í forskoðuninni gerir forritið fyrst lítið afrit.
+To swap the colors of two people, hold Shift and click.
+= Til að skipta á litum tveggja heldurðu Shift inni og smellir.
+Too fast to read
+= Of hratt til að lesa
+Translate into 10 languages at once
+= Þýddu á 10 tungumál í einu
+Translate puts your subtitles into another language, with their colors and times.
+= Þýða setur textana þína yfir á annað tungumál, með litum og tímum.
+Translate to
+= Þýða á
+Translate to all languages
+= Þýða á öll tungumál
+Translating
+= Þýði
+Try again
+= Aftur
+Turn the music down first, to hear the singer better
+= Lækka fyrst tónlistina til að heyra betur í söngvaranum
+Turn the music down first, to hear the voices better
+= Lækka fyrst tónlistina til að heyra betur í röddunum
+Two more whispers can check the words.
+= Tveir whisper í viðbót geta athugað orðin.
+Two more whispers check the words (a lot slower)
+= Tveir whisper í viðbót athuga orðin (miklu hægara)
+Two more whispers check the words, so you can pick the right one
+= Tveir whisper í viðbót athuga orðin, svo þú getir valið það rétta
+Underline (Ctrl+U)
+= Undirstrikað (Ctrl+U)
+Undo (Ctrl+Z)
+= Afturkalla (Ctrl+Z)
+Update
+= Uppfæra
+Update now
+= Uppfæra núna
+Updates
+= Uppfærslur
+Use 10 different presets
+= Notaðu 10 mismunandi útlit
+Use the subtitles I have now
+= Nota textana sem ég er með núna
+Version
+= Útgáfa
+Video copies
+= Afrit af myndböndum
+Video loaded.
+= Myndband opnað.
+VLC and some other players show them.
+= VLC og nokkrir aðrir spilarar sýna þá.
+Want your work back?
+= Viltu fá vinnuna þína aftur?
+Warming up
+= Upphitun
+Watch it
+= Horfðu á það
+What did you click right before it?
+= Hvað smelltirðu á rétt á undan?
+What do you want to make?
+= Hvað viltu búa til?
+What should it be called?
+= Hvað á það að heita?
+What should the app be able to do?
+= Hvað ætti forritið að geta gert?
+What to do
+= Hvað á að gera
+What went wrong?
+= Hvað fór úrskeiðis?
+What would you use it for?
+= Í hvað myndirðu nota það?
+What's new
+= Hvað er nýtt
+When a word is sung
+= Þegar orð er sungið
+When it opens, it asks what you want to make.
+= Þegar það opnast spyr það hvað þú viljir búa til.
+Where a color goes
+= Hvert litur fer
+Where they are shown
+= Hvar þau sjást
+Where they heard something else, you can pick the right word.
+= Þar sem þau heyrðu eitthvað annað geturðu valið rétta orðið.
+Which sounds should it look for?
+= Hvaða hljóðum á það að leita að?
+Whispering in small, soft letters
+= Hvísl með litlum, mjúkum stöfum
+WhisperX finds when each word is said.
+= WhisperX finnur hvenær hvert orð er sagt.
+Who is talking, and is it right?
+= Hver er að tala, og er það rétt?
+Whole folder
+= Heil mappa
+Whole words only
+= Bara heil orð
+Who's who
+= Hver er hver
+Windows can only play the normal sound of a video.
+= Windows getur bara spilað venjulegt hljóð myndbands.
+Windows can't play it, so the app makes a copy for the preview.
+= Windows getur ekki spilað það, svo forritið gerir afrit fyrir forskoðunina.
+With nothing selected, the whole line changes.
+= Ef ekkert er valið breytist öll línan.
+With the two extra whispers it takes a lot longer.
+= Með tveimur whisper í viðbót tekur það miklu lengri tíma.
+With your colors and effects (.ytt)
+= Með litunum þínum og áhrifum (.ytt)
+Without a selection, the whole subtitle does.
+= Ef ekkert er valið fær allur textinn hann.
+Word times are an even guess.
+= Tímar orðanna eru ágiskun.
+Word times are only estimated, so karaoke won't follow the voice exactly.
+= Tímar orðanna eru bara áætlaðir, svo karaoke fylgir röddinni ekki nákvæmlega.
+Words for sounds, like [door slams] or [sighs]
+= Orð fyrir hljóð, eins og [door slams] eða [sighs]
+Words that look wrong
+= Orð sem líta vitlaust út
+World tour
+= Heimsreisa
+Write "Blitz: Hello", and the subtitle gets the look of Blitz.
+= Skrifaðu "Blitz: Halló", og textinn fær útlit Blitz.
+Write "Blitz: Hello", or tell it who talks in your video, and it knows the voice next time.
+= Skrifaðu "Blitz: Halló", eða segðu því hver talar í myndbandinu þínu, og það þekkir röddina næst.
+Write it down
+= Skrifaðu hana niður
+Write subtitles from the speech
+= Skrifa texta eftir talinu
+Write subtitles from the voice in your video, with or without karaoke (Ctrl+T)
+= Skrifa texta eftir röddinni í myndbandinu þínu, með eða án karaoke (Ctrl+T)
+Write them myself
+= Skrifa þá sjálf(ur)
+Writing down the words on your graphics card
+= Skrifa orðin á skjákortinu þínu
+Written new.
+= Skrifað upp á nýtt.
+Wrong color?
+= Vitlaus litur?
+You already have a preset with this name.
+= Þú átt nú þegar útlit með þessu nafni.
+You can also drag a subtitle on the video to put it somewhere else.
+= Þú getur líka dregið texta á myndbandinu til að setja hann annað.
+You can also paste a link with Ctrl+V.
+= Þú getur líka límt tengil með Ctrl+V.
+You can also play a YouTube link: click YouTube (or the chain) under the video.
+= Þú getur líka spilað YouTube-tengil: smelltu á YouTube (eða keðjuna) undir myndbandinu.
+You can go on working, and your video isn't changed.
+= Þú getur haldið áfram að vinna, og myndbandinu þínu er ekki breytt.
+You can go on, and Ctrl+Z takes back what looks odd.
+= Þú getur haldið áfram, og Ctrl+Z tekur til baka það sem lítur skringilega út.
+You can look at it again any time with the ?
+= Þú getur skoðað þetta aftur hvenær sem er með ?
+You can save your own there too.
+= Þú getur líka vistað þín eigin þar.
+You can stop at any time, and the finished ones stay.
+= Þú getur hætt hvenær sem er, og þau sem eru búin haldast.
+You can type the right word yourself.
+= Þú getur skrifað rétta orðið sjálf(ur).
+You find it under My presets in all your videos.
+= Þú finnur það undir Mín útlit í öllum myndböndunum þínum.
+You found it!
+= Þú fannst það!
+You found the secret one!
+= Þú fannst leyndarmálið!
+You have a great idea?
+= Ertu með frábæra hugmynd?
+You have an idea for the app?
+= Ertu með hugmynd fyrir forritið?
+You keep typing normal letters.
+= Þú heldur áfram að skrifa venjulega stafi.
+Your colors, looks and karaoke stay, and one Ctrl+Z brings everything back.
+= Litirnir, útlitin og karaoke haldast, og eitt Ctrl+Z nær í allt aftur.
+Your last files
+= Síðustu skrárnar þínar
+Your own file isn't changed, and you can go on working.
+= Þinni eigin skrá er ekki breytt, og þú getur haldið áfram að vinna.
+Your own file isn't changed.
+= Þinni eigin skrá er ekki breytt.
+Your subtitles are fine.
+= Textarnir þínir eru í lagi.
+Your subtitles are ready!
+= Textarnir þínir eru tilbúnir!
+Your subtitles aren't in it, and the names of your files, your PC and you are taken out.
+= Textarnir þínir eru ekki í henni, og nöfn á skrám, tölvunni þinni og þér eru tekin út.
+Your subtitles stay, and the sounds come in between, like [door slams].
+= Textarnir þínir haldast, og hljóðin koma á milli, eins og [door slams].
+Your translation is ready!
+= Þýðingin þín er tilbúin!
+Your version still works.
+= Útgáfan þín virkar enn.
+Your words and their places stay.
+= Orðin þín og staðir þeirra haldast.
+Your work is back.
+= Vinnan þín er komin aftur.
+Your work is safe.
+= Vinnan þín er örugg.
+YouTube can't go below 75%.
+= YouTube kemst ekki undir 75%.
+YouTube's four caption edge effects
+= Fjögur brúnaáhrif YouTube
+Edge
+= Brún
+End
+= Endir
+Magic
+= Töfrar
+SRT file
+= SRT-skrá
+Sound words
+= Hljóð
+Start
+= Byrjun
+Style
+= Stíll
+Translate
+= Þýða
+Words
+= Orð
+in
+= inn
+out
+= út
+Before:
+= Áður:
+Version {0}
+= Útgáfa {0}
+Version {0} is ready!
+= Útgáfa {0} er tilbúin!
+Update to {0}
+= Uppfæra í {0}
+It took {0}.
+= Það tók {0}.
+All of {0}
+= Allt frá {0}
+These {#0}
+= Þessir {#0}
+A color now goes to everything {0} says.
+= Litur fer núna á allt sem {0} segir.
+{#0} subtitles of {1} have it now.
+= {#0} textar frá {1} hafa hann núna.
+{#0} subtitles have it now.
+= {#0} textar hafa hann núna.
+Click "{0}" next to the colors.
+= Smelltu á "{0}" við hliðina á litunum.
+{#0} place to check, where I wasn't sure if I heard it right
+= {#0} staður til að athuga, þar sem ég var ekki viss
+{#0} places to check, where I wasn't sure if I heard it right
+= {#0} staðir til að athuga, þar sem ég var ekki viss
+Is it "{0}"? {#1} left
+= Er það "{0}"? {#1} eftir
+{#0} left
+= {#0} eftir
+{#0} lines
+= {#0} línur
+1 line
+= 1 lína
+{#0} lines deleted.
+= {#0} línum eytt.
+Saved {0}
+= Vistað: {0}
+Exported {0}
+= Flutt út: {0}
+Opened {0} with its video.
+= {0} opnuð með myndbandinu sínu.
+Fixed {#0} words.
+= {#0} orð löguð.
+Fixed {#0} word.
+= {#0} orð lagað.
+Fix {#0} words
+= Laga {#0} orð
+Fix {#0} word
+= Laga {#0} orð
+Fix {#0} subtitles
+= Laga {#0} texta
+Fix {#0} subtitle
+= Laga {#0} texta
+{#0} words aren't in the dictionary.
+= {#0} orð eru ekki í orðabókinni.
+{#0} word isn't in the dictionary.
+= {#0} orð er ekki í orðabókinni.
+{#0} times
+= {#0} sinnum
+New badge: {0}
+= Nýtt merki: {0}
+{#0} new badges!
+= {#0} ný merki!
+{#0} of {#1} badges, and {#2} subtitles made
+= {#0} af {#1} merkjum, og {#2} textar gerðir
+{#0} of {#1}
+= {#0} af {#1}
+Translated {#0} subtitles to {1}.
+= {#0} textar þýddir á: {1}.
+Translate to {#0} languages
+= Þýða á {#0} tungumál
+{#0} translations are ready
+= {#0} þýðingar eru tilbúnar
+Downloading {0}: {1} of {2}
+= Sæki {0}: {1} af {2}
+The first start downloads {0}.
+= Fyrsta ræsing sækir {0}.
+Getting {0}, {#1} of about {#2} MB
+= Næ í {0}, {#1} af um {#2} MB
+Setting up, only this once.
+= Set allt upp, bara í þetta eina sinn.
+{0}, about {1} left
+= {0}, um {1} eftir
+{0}, almost done
+= {0}, næstum búið
+{0}, finding out how long it takes
+= {0}, finn út hvað þetta tekur langan tíma
+Done!
+= Búið!
+{#0} subtitles with {1}.
+= {#0} textar með {1}.
+Make all {#0}
+= Gera alla {#0}
+{#0} videos: {1}
+= {#0} myndbönd: {1}
+{#0} videos are done
+= {#0} myndbönd eru búin
+{0} is on the video now.
+= {0} er á myndbandinu núna.
+This one belongs to {0} now.
+= Þessi tilheyrir {0} núna.
+Welcome to {0}!
+= Velkomin(n) í {0}!
+Another language
+= Annað tungumál
+Language of the app
+= Tungumál forritsins
+The app speaks {0} when it starts again.
+= Forritið talar {0} þegar það byrjar aftur.
+Start again now
+= Byrja aftur núna
+Stop checking
+= Hætta að athuga
+Getting ready
+= Geri tilbúið
+Get it
+= Ná í það
+Turning the music down
+= Lækka tónlistina
+Listening for sounds
+= Hlusta eftir hljóðum
+Finding out the language
+= Finn út tungumálið
+Finding out who says what
+= Finn út hver segir hvað
+Matching every word to the voice
+= Stilli hvert orð eftir röddinni
+Getting ready to time the words
+= Undirbý tíma orðanna
+Listening to the voices
+= Hlusta á raddirnar
+Opening the translator
+= Opna þýðandann
+Leave it, or type a word
+= Láta það vera, eða skrifa orð
+Leave it
+= Láta það vera
+whisper.cpp checks the words
+= whisper.cpp athugar orðin
+large-v3 checks the words
+= large-v3 athugar orðin
+"{0}" was saved.
+= "{0}" var vistuð.
+Your song is ready: {#0} lines, and each word lights up when it is sung.
+= Lagið þitt er tilbúið: {#0} línur, og hvert orð lýsist upp þegar það er sungið.
+Untitled - {0}
+= Án titils - {0}
+Good! {#0} left
+= Gott! {#0} eftir
+My presets
+= Mín útlit
+Simple
+= Einfalt
+Color blends
+= Litablöndur
+Voices and moods
+= Raddir og skap
+People
+= Fólk
+Animals
+= Dýr
+At home
+= Heima
+Crashes and fights
+= Árekstrar og slagsmál
+On the road
+= Á veginum
+Weather and nature
+= Veður og náttúra
+Music
+= Tónlist
+Your own
+= Þín eigin
+Voiceover
+= Talsetning
+Voiceover is ready!
+= Talsetningin er tilbúin!
+Talk over your video with your own voice
+= Talaðu yfir myndbandið með þinni eigin rödd
+Record or stop (R)
+= Taka upp eða stöðva (R)
+Delete recording
+= Eyða upptöku
+Deletes the recording at this place of the video
+= Eyðir upptökunni á þessum stað í myndbandinu
+Save my voice
+= Vista röddina
+A sound file with only your voice, as long as the video.
+= Hljóðskrá með röddinni þinni einni, jafn löng og myndbandið.
+YouTube can use it as another language.
+= YouTube getur notað hana sem annað tungumál.
+Save the video
+= Vista myndbandið
+The video with your voice in it
+= Myndbandið með röddinni þinni
+Make my voice clearer
+= Gera röddina skýrari
+Less noise, and always equally loud
+= Minna suð og alltaf jafn hátt
+I wear headphones
+= Ég er með heyrnartól
+Then you hear the video while you talk.
+= Þá heyrirðu í myndbandinu á meðan þú talar.
+Without headphones it would be in your recording.
+= Án heyrnartóla færi það inn á upptökuna.
+Only the chosen subtitle
+= Aðeins valda textann
+Records one subtitle again.
+= Tekur einn texta upp aftur.
+It starts a moment before it, and stops by itself.
+= Það byrjar rétt á undan og stoppar sjálft.
+The sound of the video
+= Hljóðið í myndbandinu
+Off
+= Af
+Quieter while I talk
+= Lægra á meðan ég tala
+Normal
+= Venjulegt
+Voiceover needs the video as a file.
+= Talsetning þarf myndbandið sem skrá.
+It can't put your voice into a YouTube link.
+= Hún getur ekki sett röddina þína inn í YouTube-hlekk.
+Load a video first.
+= Hladdu fyrst inn myndbandi.
+Then you can talk over it.
+= Svo geturðu talað yfir það.
+Normal microphone
+= Venjulegur hljóðnemi
+Save the song
+= Vista lagið
+That was too short.
+= Þetta var of stutt.
+Nothing was heard.
+= Ekkert heyrðist.
+Is this the right microphone, and is it switched on?
+= Er þetta réttur hljóðnemi og er kveikt á honum?
+In the Windows settings under Privacy, Microphone, apps must be allowed to use it.
+= Í stillingum Windows undir Persónuvernd, Hljóðnemi verða forrit að mega nota hann.
+Recorded!
+= Tekið upp!
+Press play to hear it with the video.
+= Ýttu á spila til að heyra það með myndbandinu.
+The recording can't be kept: {0}
+= Ekki er hægt að geyma upptökuna: {0}
+Delete this recording?
+= Eyða þessari upptöku?
+It starts at {0} and is {#1} seconds long.
+= Hún byrjar á {0} og er {#1} sekúndur að lengd.
+It can't be brought back.
+= Ekki er hægt að ná henni aftur.
+Keep it
+= Halda henni
+Deleted.
+= Eytt.
+Get ready
+= Vertu til
+Recording.
+= Tek upp.
+Say what you want!
+= Segðu það sem þú vilt!
+Press the red button and talk.
+= Ýttu á rauða hnappinn og talaðu.
+With subtitles you also see here what to say.
+= Með textum sérðu líka hér hvað þú átt að segja.
+No more subtitles after this.
+= Engir fleiri textar eftir þetta.
+Say it now
+= Segðu það núna
+Your voice
+= Röddin þín
+Not recorded yet
+= Ekki tekið upp enn
+In {#0} seconds
+= Eftir {#0} sekúndur
+Press the red button.
+= Ýttu á rauða hnappinn.
+After 3, 2, 1 the video starts, and you talk.
+= Eftir 3, 2, 1 byrjar myndbandið og þú talar.
+Save the video with my voice
+= Vista myndbandið með röddinni minni
+Save the song with my voice
+= Vista lagið með röddinni minni
+Choose another name, so your video stays as it is.
+= Veldu annað nafn svo myndbandið þitt haldist óbreytt.
+Only your voice, as long as the video.
+= Aðeins röddin þín, jafn löng og myndbandið.
+In YouTube Studio you can add it as another language.
+= Í YouTube Studio geturðu bætt henni við sem öðru tungumáli.
+The picture stays exactly as it is.
+= Myndin helst nákvæmlega eins.
+Only the sound is new.
+= Aðeins hljóðið er nýtt.
+The first time it downloads {0}.
+= Í fyrsta skiptið sækir það {0}.
+Writing your voice
+= Skrifa röddina þína
+Reading the sound of the video
+= Les hljóðið úr myndbandinu
+Putting your voice in
+= Set röddina þína inn
+Saving the video
+= Vista myndbandið
+The video couldn't be saved. {0}
+= Ekki tókst að vista myndbandið. {0}
+Another program is using the microphone right now.
+= Annað forrit er að nota hljóðnemann núna.
+There is no microphone.
+= Það er enginn hljóðnemi.
+Plug one in and try again.
+= Tengdu einn og reyndu aftur.
+Windows doesn't let the app use the microphone ({#0}).
+= Windows leyfir forritinu ekki að nota hljóðnemann ({#0}).
+Look in the Windows settings under Privacy, Microphone.
+= Kíktu í stillingar Windows undir Persónuvernd, Hljóðnemi.
+Talk over your video
+= Talaðu yfir myndbandið þitt
+Voiceover records your own voice while the video plays.
+= Talsetning tekur upp þína eigin rödd á meðan myndbandið spilast.
+Your subtitles show you what to say and when.
+= Textarnir sýna þér hvað þú átt að segja og hvenær.
+Then you save the video with your voice in it, or only your voice.
+= Svo vistarðu myndbandið með röddinni þinni eða bara röddina.
+Talk over your video with your own voice!
+= Talaðu yfir myndbandið með þinni eigin rödd!
+Press the red button, and your subtitles show you what to say and when.
+= Ýttu á rauða hnappinn og textarnir sýna þér hvað þú átt að segja og hvenær.
+Then save the video with your voice in it.
+= Vistaðu svo myndbandið með röddinni þinni.
+Dream subtitles have a new name and twice as many people.
+= Dream-textarnir hafa fengið nýtt nafn og tvöfalt fleiri persónur.
+The + next to the dots shows all 14 colors, and words that light up are easy to read now.
+= + við hliðina á punktunum sýnir alla 14 litina og orð sem lýsast upp eru nú auðlesin.
+Microphone
+= Hljóðnemi
+Record
+= Taka upp
+Stop
+= Stöðva
+Close voiceover
+= Loka talsetningu
+Your projects
+= Verkefnin þín
+{#0} subtitles, today
+= {#0} textar, í dag
+{#0} subtitles, yesterday
+= {#0} textar, í gær
+{#0} subtitles, {#1} days ago
+= {#0} textar, fyrir {#1} dögum
+{#0} subtitles, {1}
+= {#0} textar, {1}
+{#0} subtitle, today
+= {#0} texti, í dag
+{#0} subtitle, yesterday
+= {#0} texti, í gær
+{#0} subtitle, {#1} days ago
+= {#0} texti, fyrir {#1} dögum
+{#0} subtitle, {1}
+= {#0} texti, {1}
+today
+= í dag
+yesterday
+= í gær
+{#0} days ago
+= fyrir {#0} dögum
+Take it off this page.
+= Taka það af þessari síðu.
+The file stays.
+= Skráin verður áfram.
+The start page shows what you worked on last, with a picture of the video.
+= Upphafssíðan sýnir það sem þú vannst síðast að, með mynd úr myndbandinu.
+One click, and you go on where you stopped.
+= Einn smellur og þú heldur áfram þar sem þú hættir.
+Newer projects
+= Nýrri verkefni
+Older projects
+= Eldri verkefni
+Straight to YouTube
+= Beint á YouTube
+With the ColorSubs extension in your browser
+= Með ColorSubs-viðbótinni í vafranum þínum
+Your subtitles go to the ColorSubs extension in your browser, and it puts them on your video
+= Textarnir þínir fara í ColorSubs-viðbótina í vafranum og hún setur þá á myndbandið
+The ColorSubs extension in your browser may get subtitles from this app
+= ColorSubs-viðbótin í vafranum má fá texta úr þessu forriti
+Your subtitles wait for the browser
+= Textarnir þínir bíða eftir vafranum
+{#0} languages wait for the browser
+= {0} tungumál bíða eftir vafranum
+Your subtitles are waiting in your browser
+= Textarnir þínir bíða í vafranum
+Open the Subtitles page of your video in YouTube Studio. The ColorSubs window there has them already.
+= Opnaðu textasíðu myndbandsins í YouTube Studio. ColorSubs-glugginn þar er þegar með þá.
+Open YouTube Studio
+= Opna YouTube Studio
+This needs the ColorSubs extension
+= Þetta þarf ColorSubs-viðbótina
+It is a small helper for your browser that puts your subtitles on YouTube. You only set it up once.
+= Hún er lítill hjálpari fyrir vafrann sem setur textana þína á YouTube. Þú setur hana bara upp einu sinni.
+Which browser do you use?
+= Hvaða vafra notar þú?
+Chrome or Edge
+= Chrome eða Edge
+Click the button. Firefox opens and asks if you want to add ColorSubs.
+= Smelltu á hnappinn. Firefox opnast og spyr hvort þú viljir bæta ColorSubs við.
+Click Add.
+= Smelltu á Bæta við.
+Firefox keeps it, so you only do this once.
+= Firefox geymir hana, svo þú gerir þetta bara einu sinni.
+Open Firefox
+= Opna Firefox
+Firefox isn't on this PC
+= Firefox er ekki á þessari tölvu
+Get Firefox first, or take the extension for Chrome or Edge.
+= Náðu fyrst í Firefox, eða taktu viðbótina fyrir Chrome eða Edge.
+Set up the extension
+= Setja upp viðbótina
+Type chrome://extensions or edge://extensions in the address bar.
+= Skrifaðu chrome://extensions eða edge://extensions í veffangastikuna.
+Switch on Developer mode.
+= Kveiktu á Developer mode.
+Click Load unpacked and choose the folder that opens now.
+= Smelltu á Load unpacked og veldu möppuna sem opnast núna.
+Put it into Firefox
+= Setja hana í Firefox
+Put it into Chrome or Edge
+= Setja hana í Chrome eða Edge
+Show the folder
+= Sýna möppuna
+Click Export, then Straight to YouTube. The ColorSubs extension in your browser puts your subtitles on the video, one language or all of them.
+= Smelltu á Flytja út og svo á Beint á YouTube. ColorSubs-viðbótin í vafranum setur textana á myndbandið, eitt tungumál eða öll.
+That didn't work
+= Þetta tókst ekki
+In many languages. It translates them first
+= Á mörgum tungumálum. Það þýðir þá fyrst
+You choose the languages, and ColorSubs translates your subtitles on this PC. Then all of them go to YouTube together.
+= Þú velur tungumálin og ColorSubs þýðir textana þína á þessari tölvu. Svo fara þeir allir saman á YouTube.
+People that look the same to colorblind people
+= Fólk sem litblindir sjá eins
+Colors for everyone
+= Litir fyrir alla
+About 1 in 12 boys and men can't tell some colors apart, most of all red and green. To them, these people look the same:
+= Um 1 af hverjum 12 strákum og körlum greinir ekki suma liti í sundur, helst rauðan og grænan. Þeim finnst þetta fólk líta eins út:
+What you see
+= Það sem þú sérð
+What they see
+= Það sem þeir sjá
+What they see with better colors
+= Það sem þeir sjá með betri litum
+The new colors
+= Nýju litirnir
+Whoever talks the most keeps their color.
+= Sá sem talar mest heldur sínum lit.
+There are more people here than colors that everybody can tell apart. Their names in front of the subtitles help.
+= Hér er fleira fólk en litir sem allir geta greint í sundur. Nöfnin þeirra fyrir framan textana hjálpa.
+Use the better colors
+= Nota betri litina
+Keep mine
+= Halda mínum
+green
+= grænn
+blue
+= blár
+white
+= hvítur
+orange
+= appelsínugulur
+pink
+= bleikur
+red
+= rauður
+gold
+= gylltur
+purple
+= fjólublár
+yellow
+= gulur
+aqua
+= blágrænn
+rose
+= rósrauður
+royal
+= kóngablár
+lavender
+= lofnarblár
+brown
+= brúnn
+Title and description
+= Titill og lýsing
+Also in many languages, for your video page
+= Fyrir síðu myndbandsins, á mörgum málum
+In many languages, with who has which color
+= Á mörgum tungumálum, og hver er með hvaða lit
+Write them like on YouTube. ColorSubs translates them, and the extension puts them on your video, so people all over the world can read what it is about.
+= Skrifaðu þau eins og á YouTube. ColorSubs þýðir þau og viðbótin setur þau á myndbandið, svo fólk um allan heim geti lesið um hvað það er.
+Title
+= Titill
+Description
+= Lýsing
++ Turn on the subtitles
+= + Kveiktu á textanum
++ Who has which color
+= + Hver er með hvaða lit
+Many people watch without subtitles and would never see your colors. This line tells them.
+= Margir horfa án texta og sæju litina þína aldrei. Þessi lína segir þeim frá því.
+A list with a colored picture for everybody who talks
+= Listi með litaðri mynd fyrir hvern sem talar
+It is at the top, because YouTube shows the first lines without a click.
+= Línan er efst, því YouTube sýnir fyrstu línurnar án þess að smella.
+It is at the end. On YouTube the dots have their colors. Click again when you change one.
+= Listinn er neðst. Á YouTube eru punktarnir í sínum litum. Smelltu aftur ef þú breytir lit.
+Nobody has a name yet. Close this, click Names under the timeline, and write who is who.
+= Enginn er kominn með nafn. Lokaðu þessu, smelltu á Nöfn undir tímalínunni og skrifaðu hver er hver.
+Links, hashtags, credits and names stay as they are in every language.
+= Tenglar, myllumerki, þakkir og nöfn haldast óbreytt á öllum tungumálum.
+Copy the description
+= Afrita lýsinguna
+In many languages
+= Á mörgum tungumálum
+Another program is using the clipboard. Try again.
+= Annað forrit er að nota klippiborðið. Reyndu aftur.
+The subtitles
+= Textarnir
+The title and the description of the video
+= Titill og lýsing myndbandsins
+Write them
+= Skrifa þau
+Change them
+= Breyta þeim
+Your titles are waiting in your browser
+= Titlarnir þínir bíða í vafranum
+Your extension needs its update
+= Viðbótin þín þarf uppfærslu
+The titles need the new version of the ColorSubs extension. You set it up the same way as the first time.
+= Titlarnir þurfa nýju útgáfuna af ColorSubs-viðbótinni. Þú setur hana upp eins og í fyrsta skiptið.
+Titles in all languages
+= Titlar á öllum tungumálum
+Click Export, then Title and description. ColorSubs translates them, and the extension puts them on YouTube. It can also write who has which color.
+= Smelltu á Flytja út og svo á Titill og lýsing. ColorSubs þýðir þau og viðbótin setur þau á YouTube. Það skrifar líka hver er með hvaða lit.
+Some people can't tell red and green apart. Fix shows you how they see your subtitles, and finds better colors with one click.
+= Sumir greina ekki rauðan og grænan í sundur. Laga sýnir þér hvernig þeir sjá textana þína og finnur betri liti með einum smelli.
+Follow
+= Elta
+Stop following
+= Hætta að elta
+The subtitle stays in one place again
+= Textinn helst aftur á sama stað
+The subtitle moves along with somebody in the video. Click here, and then click them.
+= Textinn hreyfist með einhverjum í myndbandinu. Smelltu hér og svo á manneskjuna.
+This needs the video on this PC
+= Til þess þarf myndbandið að vera á þessari tölvu
+A YouTube link can only be played, but the app has to look at the pictures of the video. Open the video file with Load video.
+= YouTube-tengil er bara hægt að spila, en forritið þarf að skoða myndirnar í myndbandinu. Opnaðu myndbandsskrána.
+Open your video first. Then the app can look at its pictures.
+= Opnaðu myndbandið þitt fyrst. Þá getur forritið skoðað myndirnar í því.
+This needs the speech helpers
+= Til þess þarf talhjálpina
+They can read the pictures of a video too. Use Magic or Speech to text once, and the app gets them.
+= Hún getur líka lesið myndirnar í myndbandi. Notaðu Töfra eða Tal í texta einu sinni og forritið sækir hana.
+Click what the subtitle should follow
+= Smelltu á það sem textinn á að elta
+Click what the {#0} subtitles should follow
+= Smelltu á það sem textarnir {#0} eiga að elta
+Following
+= Elti
+Following {#0}%
+= Elti {#0}%
+The subtitles stay in one place again.
+= Textarnir haldast aftur á sama stað.
+There is nothing to hold on to at this spot, everything around it looks the same. Click on an edge, a face or something with a pattern.
+= Á þessum stað er ekkert til að halda í, allt í kring lítur eins út. Smelltu á brún, andlit eða eitthvað með mynstri.
+This part of the video can't be read.
+= Ekki er hægt að lesa þennan hluta myndbandsins.
+I can't see it anymore from {0} on
+= Ég sé það ekki lengur frá {0}
+I can't see it before {0}
+= Ég sé það ekki fyrir {0}
+Until then the subtitle follows it, and then it stays where it is. That is right when there is a cut. If not, click Stop following and try another spot, like an edge or a face.
+= Þangað til eltir textinn það og svo stoppar hann. Það er rétt ef klippt er þar. Annars skaltu smella á Hætta að elta og prófa annan stað, til dæmis brún eða andlit.
+Until then the subtitle waits at that place, and then it follows. That is right when there is a cut. If not, click Stop following and try another spot, like an edge or a face.
+= Þangað til bíður textinn á þeim stað og svo eltir hann. Það er rétt ef klippt er þar. Annars skaltu smella á Hætta að elta og prófa annan stað, til dæmis brún eða andlit.
+Subtitles that follow
+= Textar sem elta
+Click Follow, and then click somebody in your video. The subtitle moves along with them, on YouTube too.
+= Smelltu á Elta og svo á einhvern í myndbandinu. Textinn hreyfist með, líka á YouTube.
+The subtitle stays in one place again.
+= Textinn helst aftur á sama stað.
+The subtitle follows it now. Drag the subtitle to put it closer or farther away.
+= Textinn eltir núna. Dragðu hann til að setja hann nær eða fjær.
+{#0} subtitles follow it now. Drag one to put it closer or farther away.
+= {#0} textar elta núna. Dragðu einn til að setja hann nær eða fjær.
+Everybody who talks gets a color of their own, and every word lights up when it is said. The + next to the dots shows all 14 colors.
+= Allir sem tala fá sinn eigin lit, og hvert orð lýsist upp þegar það er sagt. + við hliðina á punktunum sýnir alla 14 litina.
+On GitHub everybody can read it, and you need a free account there.
+= Á GitHub geta allir lesið það, og þú þarft ókeypis aðgang þar.
+Copy it and open GitHub
+= Afrita og opna GitHub
+Copied! Paste it on the page that opens now with Ctrl+V.
+= Afritað! Límdu það á síðuna sem opnast núna með Ctrl+V.

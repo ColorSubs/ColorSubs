@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_name__",
+  "short_name": "ColorSubs",
+  "version": "1.2.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsd7zpHsYxfHNXTyPKyWPkwzz2YgEp8C7USuvP/XUzW9TC4aGKyF+ihoosdhZ4DNMy/7EGOz0nfioxEbPVX7JD/S3z7OGH8zo1OBrUnV1xv1CnnnZd4O+fbuIJduz4tEtEoREFYYR/yK5rTUXtRHG0Lyj0PoRjfxBwoeuTB/JFsQj/XBPzLxa2I685YZ5bwd3JJrbodEy/w/zGk1zCtb3RQ5lhawLzNhKCbHW8xm6u4oPQLKcqLqwDf8hDKJCvtNEzN4NUVmw5byFOAKphMxsOUNUoDBu5bJdTxAzBsDkLk/u5d4hFDM+C8tt2u27zV+J1ygzN2KxeRVXFzy8uEIhXQIDAQAB",
+  "description": "__MSG_about__",
+  "default_locale": "en",
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_icon": { "16": "icons/16.png", "32": "icons/32.png" }, "default_title": "ColorSubs", "default_popup": "popup.html" },
+  "permissions": ["nativeMessaging"],
+  "background": { "service_worker": "link.js", "scripts": ["link.js"] },
+  "content_scripts": [
+    { "matches": ["https://studio.youtube.com/*"], "js": ["languages.js", "studio.js", "panel.js"], "run_at": "document_idle" }
+  ],
+  "browser_specific_settings": {
+    "gecko": { "id": "uploader@colorsubs.app", "strict_min_version": "140.0", "data_collection_permissions": { "required": ["none"] } }
+  }
+}

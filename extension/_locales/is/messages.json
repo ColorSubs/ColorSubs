@@ -1,0 +1,272 @@
+{
+ "name": {
+  "message": "ColorSubs: hlaða upp lituðum textum"
+ },
+ "about": {
+  "message": "Setur ColorSubs-textana þína á YouTube-myndböndin þín: eitt tungumál eða öll, án allra smellanna. Safnar engum gögnum."
+ },
+ "button": {
+  "message": "Bæta við textum"
+ },
+ "close": {
+  "message": "Minnka"
+ },
+ "remove": {
+  "message": "Taka af listanum"
+ },
+ "moreFiles": {
+  "message": "Fleiri skrár"
+ },
+ "dropHere": {
+  "message": "Dragðu textana þína hingað"
+ },
+ "dropMore": {
+  "message": "eða smelltu til að velja. Þú getur tekið mörg tungumál í einu."
+ },
+ "private": {
+  "message": "Einkamál: skrárnar þínar fara á YouTube og hvergi annað."
+ },
+ "fromApp": {
+  "message": "úr forritinu"
+ },
+ "appThere": {
+  "message": "Tengt við ColorSubs-forritið. Smelltu þar á Flytja út og svo á Beint á YouTube."
+ },
+ "whichLanguage": {
+  "message": "Hvaða tungumál er þetta?"
+ },
+ "wrongAss": {
+  "message": ".ass-skrá er fyrir ColorSubs-forritið. Opnaðu hana þar, smelltu á Flytja út og veldu Fyrir YouTube. Dragðu svo .ytt-skrána hingað."
+ },
+ "wrongFile": {
+  "message": "\"$WHAT$\" er ekki textaskrá.",
+  "placeholders": {
+   "what": {
+    "content": "$1"
+   }
+  }
+ },
+ "goTitle": {
+  "message": "Hvaða myndband?"
+ },
+ "goSubtitles": {
+  "message": "Textar fara á textasíðu myndbandsins."
+ },
+ "goVideo": {
+  "message": "Smelltu á myndbandið sem á að fá textana þína."
+ },
+ "goButton": {
+  "message": "Opna textasíðuna"
+ },
+ "howMe": {
+  "message": "Ég skoða það og ýti sjálf(ur) á Birta"
+ },
+ "howDraft": {
+  "message": "Vista sem drög, enginn sér þá strax"
+ },
+ "howPublish": {
+  "message": "Birta strax"
+ },
+ "needLanguage": {
+  "message": "Veldu fyrst tungumálið"
+ },
+ "goOne": {
+  "message": "Setja á YouTube"
+ },
+ "goMany": {
+  "message": "Setja alla $WHAT$ á YouTube",
+  "placeholders": {
+   "what": {
+    "content": "$1"
+   }
+  }
+ },
+ "stop": {
+  "message": "Stöðva"
+ },
+ "leaveIt": {
+  "message": "Láta þá vera"
+ },
+ "replaceIt": {
+  "message": "Skipta þeim út"
+ },
+ "haveTitle": {
+  "message": "Það eru þegar til textar á þessu tungumáli: $WHAT$",
+  "placeholders": {
+   "what": {
+    "content": "$1"
+   }
+  }
+ },
+ "haveText": {
+  "message": "Einhver setti þá inn í höndunum. Skipta þeim út fyrir skrána þína? Þeir gömlu hverfa."
+ },
+ "openTitle": {
+  "message": "Textaritillinn er opinn"
+ },
+ "openText": {
+  "message": "Lokaðu honum fyrst svo ekkert glatist. Reyndu svo aftur."
+ },
+ "noLanguageTitle": {
+  "message": "YouTube er ekki með þetta tungumál"
+ },
+ "noLanguageText": {
+  "message": "Veldu annað í listanum og reyndu aftur."
+ },
+ "refusedTitle": {
+  "message": "YouTube tók ekki við þessari skrá"
+ },
+ "refusedText": {
+  "message": "Flyttu hana aftur út í ColorSubs með „Fyrir YouTube“ og prófaðu nýju skrána."
+ },
+ "lostTitle": {
+  "message": "Ég festist hér"
+ },
+ "lostText": {
+  "message": "YouTube gæti verið hægt eða síðan breytt. Reyndu aftur eða gerðu það í höndunum:"
+ },
+ "hand1": {
+  "message": "Bættu tungumálinu við og smelltu á blýantinn við hliðina."
+ },
+ "hand2": {
+  "message": "Smelltu á Hlaða upp skrá og svo á Með tímasetningu."
+ },
+ "hand3": {
+  "message": "Veldu .ytt-skrána þína."
+ },
+ "hand4": {
+  "message": "Smelltu á Birta."
+ },
+ "videoLanguageTitle": {
+  "message": "Fyrst: tungumál myndbandsins"
+ },
+ "videoLanguageText": {
+  "message": "YouTube spyr hvaða tungumál er talað í myndbandinu. Veldu það á síðunni og ýttu á Staðfesta, þá held ég áfram."
+ },
+ "sayLanguage": {
+  "message": "Leita að tungumálinu…"
+ },
+ "sayOpen": {
+  "message": "Opna ritilinn…"
+ },
+ "sayFile": {
+  "message": "Afhendi skrána þína…"
+ },
+ "sayWait": {
+  "message": "Tilbúið. Bíð eftir að þú ýtir á Birta."
+ },
+ "sayDraft": {
+  "message": "Vista sem drög…"
+ },
+ "sayPublish": {
+  "message": "Birti…"
+ },
+ "skipped": {
+  "message": "Látið vera eins og það var"
+ },
+ "checkTitle": {
+  "message": "Skoðaðu þetta og ýttu á Birta"
+ },
+ "checkText": {
+  "message": "Forskoðunin hér er án lita. Það er eðlilegt: þeir sjást á myndbandinu sjálfu. Ekki breyta textanum hér, annars tapast litirnir."
+ },
+ "done": {
+  "message": "Komið á YouTube"
+ },
+ "closed": {
+  "message": "Lokað án þess að birta"
+ },
+ "doneDraft": {
+  "message": "Vistað sem drög"
+ },
+ "stopped": {
+  "message": "Stöðvað"
+ },
+ "failed": {
+  "message": "Þetta tókst ekki"
+ },
+ "allOne": {
+  "message": "Textarnir þínir eru komnir!"
+ },
+ "allMany": {
+  "message": "Öll $WHAT$ tungumálin eru komin!",
+  "placeholders": {
+   "what": {
+    "content": "$1"
+   }
+  }
+ },
+ "afterDraft": {
+  "message": "Enginn sér þá fyrr en þú ýtir á Birta við hvern og einn."
+ },
+ "afterPublish": {
+  "message": "Opnaðu myndbandið og kveiktu á textanum til að sjá litina. Það getur tekið nokkrar mínútur."
+ },
+ "popTitle": {
+  "message": "Litaðir textar, beint á YouTube"
+ },
+ "pop1": {
+  "message": "Smelltu á Flytja út í ColorSubs og veldu Fyrir YouTube."
+ },
+ "pop2": {
+  "message": "Opnaðu textasíðu myndbandsins í YouTube Studio."
+ },
+ "pop3": {
+  "message": "Smelltu á Bæta við textum neðst til hægri og dragðu skrárnar þangað."
+ },
+ "popButton": {
+  "message": "Opna YouTube Studio"
+ },
+ "popPrivate": {
+  "message": "Einkamál: ekkert er vistað, talið eða sent. Ekki gert af YouTube."
+ },
+ "titles": {
+  "message": "Titlar og lýsingar"
+ },
+ "titlesHint": {
+  "message": "YouTube er ekki með drög fyrir titla. Ef myndbandið er opinbert sjá allir þá strax."
+ },
+ "titlesGo": {
+  "message": "Setja $WHAT$ titla á YouTube",
+  "placeholders": {
+   "what": {
+    "content": "$1"
+   }
+  }
+ },
+ "titlesGoOne": {
+  "message": "Setja titilinn á YouTube"
+ },
+ "titlesHaveTitle": {
+  "message": "Sum tungumál eru þegar með titil"
+ },
+ "titlesHaveText": {
+  "message": "Skipta þeim út fyrir þá nýju? Þinn eigin titill á tungumáli myndbandsins helst alltaf."
+ },
+ "titleOriginal": {
+  "message": "Þinn eigin titill helst"
+ },
+ "titlesDoneOne": {
+  "message": "Titillinn er kominn!"
+ },
+ "titlesDone": {
+  "message": "Allir $WHAT$ titlarnir eru komnir!",
+  "placeholders": {
+   "what": {
+    "content": "$1"
+   }
+  }
+ },
+ "titlesAfter": {
+  "message": "Fólk sem notar YouTube á þessum tungumálum sér þá."
+ },
+ "titleRefusedTitle": {
+  "message": "YouTube tók ekki við titli"
+ },
+ "titleRefusedText": {
+  "message": "Kannski er hann of langur á því tungumáli. Breyttu honum í ColorSubs og sendu hann aftur."
+ },
+ "titleLostText": {
+  "message": "YouTube gæti verið hægt eða síðan breytt. Reyndu aftur eða afritaðu þá úr skránni „Titles and descriptions“ sem ColorSubs bjó til."
+ }
+}

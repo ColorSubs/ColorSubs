@@ -1,0 +1,9 @@
+# What building and testing makes
+/YTColorSubtitles.exe
+/ColorSubs Setup.exe
+/ColorSubs-Setup.exe
+/ColorSubs extension *
+/test-output/
+__pycache__/
+*.user
+Thumbs.db

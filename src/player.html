@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>ColorSubs</title>
+<style>html, body { margin: 0; height: 100%; background: #161618; overflow: hidden } #p { width: 100%; height: 100%; border: 0 }</style>
+</head>
+<body>
+<div id="p"></div>
+<script>
+  // YouTube's own player, and a few messages between it and the app. The part after # is the video and where to start.
+  var part = location.hash.slice(1).split(','), player = null, ready = false;
+  // Before a video has played, going to a place would start it. So the place is kept until somebody presses play.
+  var place = null;
+  function untouched() { var s = player.getPlayerState(); return s === -1 || s === 5; }
+  function send(o) { window.chrome.webview.postMessage(JSON.stringify(o)); }
+  function go(what, value) {
+    if (!ready) return;
+    if (what === 'play') { if (place !== null) player.seekTo(place, true); place = null; player.playVideo(); }
+    if (what === 'pause') player.pauseVideo();
+    if (what === 'seek') { if (untouched()) place = value; else player.seekTo(value, true); }
+  }
+  function now(more) {
+    var o = more || {};
+    if (!untouched()) place = null;
+    o.time = place !== null ? place : player.getCurrentTime(); o.state = player.getPlayerState(); o.rate = player.getPlaybackRate(); o.length = player.getDuration();
+    send(o);
+  }
+  function onYouTubeIframeAPIReady() {
+    player = new YT.Player('p', {
+      width: '100%', height: '100%', videoId: part[0], host: 'https://www.youtube-nocookie.com',
+      playerVars: { playsinline: 1, rel: 0, start: parseInt(part[1] || '0', 10), origin: location.origin },
+      events: {
+        onReady: function () { ready = true; now({ ready: 1, title: (player.getVideoData() || {}).title || '' }); setInterval(now, 200); },
+        onStateChange: function () { now(); },
+        onError: function (e) { send({ error: e.data }); }
+      }
+    });
+  }
+  var s = document.createElement('script');
+  s.src = 'https://www.youtube.com/iframe_api';
+  s.onerror = function () { send({ error: 0 }); };
+  document.head.appendChild(s);
+</script>
+</body>
+</html>

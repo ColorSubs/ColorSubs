@@ -1,0 +1,1875 @@
+# ColorSubs in Spanish. An English text, and under it = and the translation. {0} stands for anything, {#0} for a number.
+- Dash
+= - Guion
++ Add a name
+= + Añadir un nombre
++ Add line
+= + Añadir línea
++ Add line makes a new subtitle where the video is now.
+= + Añadir línea crea un subtítulo nuevo donde está el video ahora.
++ New style
+= + Estilo nuevo
++ Save this look
+= + Guardar este aspecto
+A color for each person, and their names when I know the voice
+= Un color para cada persona, y su nombre si conozco la voz
+A color now goes only to this subtitle.
+= Ahora un color solo va a este subtítulo.
+A color now goes to every subtitle with the same color.
+= Ahora un color va a todos los subtítulos del mismo color.
+A computer translation has mistakes, most of all in small languages.
+= Una traducción por computadora tiene errores, sobre todo en idiomas pequeños.
+A computer translation has mistakes, so read it through.
+= Una traducción por computadora tiene errores, así que léela entera.
+A language you use for the first time also downloads its word timing model: 0.4 GB for English, French, German, Spanish and Italian, 3.9 GB for Norwegian, about 1.3 GB for others.
+= Un idioma que usas por primera vez también descarga su modelo para los tiempos de las palabras: 0.4 GB para inglés, francés, alemán, español e italiano, 3.9 GB para noruego y unos 1.3 GB para otros.
+A look for each person.
+= Un aspecto para cada persona.
+A new line lasts
+= Una línea nueva dura
+A new name, and a new start
+= Un nombre nuevo y un comienzo nuevo
+A new version is ready
+= Hay una versión nueva
+A preset with one color per person.
+= Un aspecto con un color por persona.
+A saved look.
+= Un aspecto guardado.
+A subtitle editor for YouTube, with colors, glow and effects that show on the video itself.
+= Un editor de subtítulos para YouTube, con colores, brillo y efectos que se ven en el propio video.
+AAAAAH!
+= ¡AAAAAH!
+About
+= Acerca de
+About a minute left.
+= Queda más o menos un minuto.
+Add
+= Añadir
+Add a subtitle at the playhead (Ctrl+Enter)
+= Añadir un subtítulo en la posición actual (Ctrl+Enter)
+After Magic, click a subtitle and a color: everything that person says gets it.
+= Después de Magia, haz clic en un subtítulo y en un color: lo recibe todo lo que dice esa persona.
+Afterwards it asks you about the words it wasn't sure of.
+= Después te pregunta por las palabras de las que no estaba segura.
+ALL CAPS
+= MAYÚSCULAS
+ALL CAPS, for the selected words or subtitles.
+= MAYÚSCULAS para las palabras o los subtítulos seleccionados.
+All in this color
+= Todo en este color
+All languages, in a folder
+= Todos los idiomas, en una carpeta
+All your subtitles are in this list.
+= Todos tus subtítulos están en esta lista.
+Also while I type, like "Blitz: Hello"
+= También mientras escribo, como "Blitz: Hola"
+Animations are turned off in Windows on this PC.
+= Las animaciones están desactivadas en Windows en este PC.
+Any other sound.
+= Cualquier otro sonido.
+App and files
+= App y archivos
+around every line ♪
+= alrededor de cada línea ♪
+Around the line ♪
+= Alrededor de la línea ♪
+Around the selected words
+= Alrededor de las palabras seleccionadas
+At the cursor
+= En el cursor
+At the top of the video
+= Arriba en el video
+Back
+= Atrás
+Back 1 second (Alt+Left)
+= 1 segundo atrás (Alt+Izquierda)
+Back to normal
+= Volver a lo normal
+Back to the list
+= Volver a la lista
+Badges
+= Insignias
+Badges: the ones you have, and the ones you can still get
+= Insignias: las que tienes y las que aún puedes ganar
+Bang!
+= ¡Bang!
+Before
+= Antes
+Bevel
+= Bisel
+Bigger (Ctrl and +).
+= Más grande (Ctrl y +).
+Blend from the text color to a second color
+= Pasar del color del texto a un segundo color
+Bold (Ctrl+B)
+= Negrita (Ctrl+B)
+Both (recommended)
+= Los dos (recomendado)
+Both languages
+= Los dos idiomas
+Both languages are on the video now, and in the files you export.
+= Los dos idiomas están ahora en el video y en los archivos que exportas.
+Box
+= Caja
+Buttons and marks
+= Botones y marcas
+Buttons blend into
+= Los botones se mezclan con
+Cancel
+= Cancelar
+Change
+= Cambiar
+Change smoothly from the text color to another color while the line is on screen
+= Cambiar poco a poco del color del texto a otro color mientras la línea está en pantalla
+Change the text
+= Cambia el texto
+Check
+= Revisar
+Check 50 marked words
+= Revisa 50 palabras marcadas
+Check now
+= Buscar ahora
+Check the times
+= Revisa los tiempos
+Check the words, then press play.
+= Revisa las palabras y luego dale a reproducir.
+Check them
+= Revisarlas
+Choose
+= Elegir
+Choose a video first
+= Primero elige un video
+Choose another one.
+= Elige otro.
+Choose file
+= Elegir archivo
+Choose folder
+= Elegir carpeta
+Choose how each person looks.
+= Elige cómo se ve cada persona.
+Choose videos
+= Elegir videos
+Choose your music video first
+= Primero elige tu video musical
+Clean up at the end, like the Fix button
+= Limpiar al final, como el botón Arreglar
+Clear
+= Limpiar
+Click a marked word to see what they heard, and choose the right one.
+= Haz clic en una palabra marcada para ver lo que oyeron y elige la correcta.
+Click a name to see its page.
+= Haz clic en un nombre para ver su página.
+Click Add language, then Add, Upload file and With timing, and choose the file of that language.
+= Haz clic en Añadir idioma, luego en Añadir, Subir archivo y Con tiempo, y elige el archivo de ese idioma.
+Click again for normal letters (Ctrl+Shift+U).
+= Haz clic otra vez para letras normales (Ctrl+Shift+U).
+Click again to take it away.
+= Haz clic otra vez para quitarlo.
+Click another word to change it, or drag it on the timeline.
+= Haz clic en otra palabra para cambiarlo, o arrástralo en la línea de tiempo.
+Click Export and then For YouTube.
+= Haz clic en Exportar y luego en Para YouTube.
+Click it to play, or drag a subtitle to move it.
+= Haz clic para reproducir, o arrastra un subtítulo para moverlo.
+Click Load video, or drop the file on the window.
+= Haz clic en Cargar video, o suelta el archivo en la ventana.
+Click one to change it.
+= Haz clic en uno para cambiarlo.
+Click the subtitle with the right mouse button and choose Listen again.
+= Haz clic en el subtítulo con el botón derecho y elige Escuchar otra vez.
+Click to see them
+= Haz clic para verlas
+Close
+= Cerrar
+Close (Esc)
+= Cerrar (Esc)
+Close tiny gaps
+= Cerrar huecos muy pequeños
+Codes
+= Códigos
+Color and see-through level of the box behind the text
+= Color y transparencia de la caja detrás del texto
+Color change to
+= Cambiar de color a
+Color of the glow, shadow or bevel
+= Color del brillo, la sombra o el bisel
+Color of the light
+= Color de la luz
+Color of the selected words.
+= Color de las palabras seleccionadas.
+Color of the word effect
+= Color del efecto de las palabras
+Colors
+= Colores
+Colors, effects and times stay.
+= Los colores, los efectos y los tiempos se quedan.
+Const-me only
+= Solo Const-me
+Const-me's Whisper can't find it out by itself.
+= El Whisper de Const-me no puede averiguarlo solo.
+Const-me's Whisper writes the words on your graphics card.
+= El Whisper de Const-me escribe las palabras en tu tarjeta gráfica.
+Copy it, and pass it on.
+= Cópiala y pásala.
+Copy my idea
+= Copiar mi idea
+Copy the report
+= Copiar el informe
+Copy the selected lines right after themselves (Ctrl+D)
+= Copiar las líneas seleccionadas justo después de ellas (Ctrl+D)
+Counting
+= Contando
+Create and change styles
+= Crear y cambiar estilos
+Dashes taken away.
+= Guiones quitados.
+Delete
+= Borrar
+Delete the selected lines (Delete)
+= Borrar las líneas seleccionadas (Supr)
+Delete this preset
+= Borrar este aspecto
+Detective
+= Detective
+Did it hear something wrong?
+= ¿Oyó algo mal?
+Do it again, and it listens in another way.
+= Hazlo otra vez y escucha de otra manera.
+Done
+= Listo
+Double-click for the normal size.
+= Doble clic para el tamaño normal.
+Double-click to see everything.
+= Doble clic para verlo todo.
+Download and start
+= Descargar y empezar
+Download and translate
+= Descargar y traducir
+Drag it to move it, and drag its ends to make it longer or shorter.
+= Arrástralo para moverlo, y arrastra sus extremos para alargarlo o acortarlo.
+Drag the bright part to scroll, and its ends to zoom.
+= Arrastra la parte clara para desplazarte, y sus extremos para acercar.
+Drag to make the timeline higher.
+= Arrastra para hacer más alta la línea de tiempo.
+Drag to make the video bigger or smaller.
+= Arrastra para hacer el video más grande o más pequeño.
+More colors
+= Más colores
+Color Crew
+= Color Crew
+Duplicate
+= Duplicar
+Edit styles
+= Editar estilos
+Edit those in the code box.
+= Edítalas en el cuadro de códigos.
+End this line at the playhead (F8)
+= Terminar esta línea en la posición actual (F8)
+Engine
+= Motor
+Every block is a subtitle.
+= Cada bloque es un subtítulo.
+Every word lights up when it is sung
+= Cada palabra se ilumina cuando se canta
+Everything is checked!
+= ¡Todo está revisado!
+Everything looks good.
+= Todo se ve bien.
+Everything runs on your own PC.
+= Todo funciona en tu propio PC.
+Export
+= Exportar
+Export a file for YouTube
+= Exporta un archivo para YouTube
+Fade
+= Fundido
+Fade in and out
+= Aparecer y desaparecer poco a poco
+Fastest, and needs no Python.
+= El más rápido, y no necesita Python.
+Files and new lines
+= Archivos y líneas nuevas
+Files for YouTube, with your colors (.ytt)
+= Archivos para YouTube, con tus colores (.ytt)
+Files to open here again (.ass)
+= Archivos para abrir aquí otra vez (.ass)
+Find
+= Buscar
+Find and repair everything that is wrong: overlaps, short and empty ones, long rows, spaces and words
+= Buscar y arreglar todo lo que está mal: solapes, cortos y vacíos, filas largas, espacios y palabras
+Find out by itself
+= Averiguarlo solo
+Find out by itself how many people there are
+= Averiguar solo cuántas personas hay
+Find out who is talking in my subtitles
+= Averiguar quién habla en mis subtítulos
+Find words in all subtitles, and replace them (Ctrl+F)
+= Buscar palabras en todos los subtítulos y reemplazarlas (Ctrl+F)
+Find words that are written wrong
+= Buscar palabras mal escritas
+Finds door slams, laughs and other sounds in the whole video by itself
+= Encuentra portazos, risas y otros sonidos en todo el video
+First song
+= Primera canción
+First steps
+= Primeros pasos
+Fix
+= Arreglar
+Fix finds everything that is wrong, like subtitles that overlap, blink away or are empty, and repairs it with one click.
+= Arreglar encuentra todo lo que está mal, como subtítulos que se solapan, parpadean o están vacíos, y lo repara con un clic.
+For a music video, click Song: it lights up each word when it is sung.
+= Para un video musical, haz clic en Canción: ilumina cada palabra cuando se canta.
+For music videos: writes the words, lights each one up when it is sung, and puts ♪ around the lines
+= Para videos musicales: escribe la letra, ilumina cada palabra cuando se canta y pone ♪ alrededor de las líneas
+For one video or a whole folder.
+= Para un video o una carpeta entera.
+For some more, hold Ctrl and click them in the list.
+= Para algunos más, mantén Ctrl y haz clic en ellos en la lista.
+For YouTube
+= Para YouTube
+Forward 1 second (Alt+Right)
+= 1 segundo adelante (Alt+Derecha)
+Full screen (F11)
+= Pantalla completa (F11)
+Get it back
+= Recuperarlo
+Get yourself a snack, and come back when it's done.
+= Ve por algo de comer y vuelve cuando esté listo.
+Getting the sound out of the video
+= Sacando el sonido del video
+Getting this file ready
+= Preparando este archivo
+Give 5 people a name and a look
+= Dale nombre y aspecto a 5 personas
+Give a subtitle the look you want, and save it here for all your videos.
+= Dale a un subtítulo el aspecto que quieras y guárdalo aquí para todos tus videos.
+Give each person their own color
+= Dar a cada persona su propio color
+Give each speaker their own.
+= Dale a cada uno el suyo.
+Give every letter its own color
+= Dar a cada letra su propio color
+Give it a look
+= Dale un aspecto
+Glow
+= Brillo
+Glow and motion
+= Brillo y movimiento
+Go back to the color of the style
+= Volver al color del estilo
+Go on with something you saved
+= Sigue con algo que guardaste
+Go to the next one
+= Ir al siguiente
+Good ears
+= Buen oído
+Good for shouting.
+= Bueno para gritar.
+Good!
+= ¡Bien!
+Gradient
+= Degradado
+Grow
+= Crecer
+Hard shadow
+= Sombra dura
+Have fun!
+= ¡Diviértete!
+Hear it here too?
+= ¿Oírlo aquí también?
+Hear the word again
+= Oír la palabra otra vez
+Here you write what the selected subtitle says.
+= Aquí escribes lo que dice el subtítulo seleccionado.
+Hi!
+= ¡Hola!
+Hold Shift to swap two people in the whole file.
+= Mantén Shift para intercambiar dos personas en todo el archivo.
+Hours:minutes:seconds.
+= Horas:minutos:segundos.
+How long the line stays on screen
+= Cuánto tiempo se queda la línea en pantalla
+How many
+= Cuántos
+I have an idea
+= Tengo una idea
+I hear one person.
+= Oigo a una persona.
+Ideas
+= Ideas
+If it is not, just type the right one.
+= Si no lo es, escribe la correcta.
+If the app ever closes before you saved, it asks if you want your work back.
+= Si la app se cierra antes de que guardes, te pregunta si quieres recuperar tu trabajo.
+In YouTube Studio, open Subtitles and pick your video.
+= En YouTube Studio, abre Subtítulos y elige tu video.
+In YouTube Studio, open Subtitles, choose your video, click Add and Upload file, and pick With timing.
+= En YouTube Studio, abre Subtítulos, elige tu video, haz clic en Añadir y Subir archivo, y elige Con tiempo.
+Installation
+= Instalación
+Is it still wrong?
+= ¿Sigue mal?
+It can also make all languages at once and put them in a folder.
+= También puede hacer todos los idiomas a la vez y ponerlos en una carpeta.
+It can hear some words wrong, so read them once.
+= Puede oír mal algunas palabras, así que léelas una vez.
+It can hear something wrong, so look through them.
+= Puede oír algo mal, así que revísalos.
+It closes for a moment and opens again.
+= Se cierra un momento y se abre otra vez.
+It goes away from My presets.
+= Desaparece de Mis aspectos.
+It is a new file, because the other one was saved after that.
+= Es un archivo nuevo, porque el otro se guardó después.
+It is right, remember it
+= Está bien, recuérdala
+It keeps the colors, the font and the effects of the selected subtitle.
+= Guarda los colores, la letra y los efectos del subtítulo seleccionado.
+It makes finished subtitles by itself: the words, a color for each person, songs with ♪, screaming in ALL CAPS, and sounds like [door slams].
+= Hace subtítulos terminados sin ayuda: las palabras, un color para cada persona, canciones con ♪, gritos en MAYÚSCULAS y sonidos como [door slams].
+It may be damaged, or not a video at all.
+= Puede estar dañado, o no ser un video.
+It plays in YouTube's own player, and your subtitles run right next to it.
+= Se reproduce en el reproductor de YouTube, y tus subtítulos van justo al lado.
+It should look like https://youtu.be/ and then 11 letters.
+= Debería verse como https://youtu.be/ y luego 11 letras.
+It takes about as long as the video itself, on top of the rest.
+= Tarda más o menos lo que dura el video, además del resto.
+It takes about two minutes.
+= Tarda unos dos minutos.
+It works for one video or a whole folder.
+= Funciona con un video o con una carpeta entera.
+It works on your own PC, and nothing is sent anywhere.
+= Funciona en tu propio PC y no se envía nada a ningún sitio.
+It works on your own PC, and your text isn't sent to anyone.
+= Funciona en tu propio PC y tu texto no se envía a nadie.
+It works on your own PC, so many languages take a while.
+= Funciona en tu propio PC, así que muchos idiomas tardan un rato.
+It works on your own PC.
+= Funciona en tu propio PC.
+Italic (Ctrl+I)
+= Cursiva (Ctrl+I)
+It's right
+= Está bien
+Karaoke
+= Karaoke
+Keep short ones on screen for
+= Dejar los cortos en pantalla
+Language
+= Idioma
+Language of the song
+= Idioma de la canción
+Language of the subtitles
+= Idioma de los subtítulos
+Later
+= Más tarde
+Leave this off if your program shows codes like <font> in the text.
+= Déjalo desactivado si tu programa muestra códigos como <font> en el texto.
+Legend
+= Leyenda
+Let Magic do 3 videos in a row
+= Deja que Magia haga 3 videos seguidos
+Let Magic find a looong word
+= Deja que Magia encuentre una palabra laaarga
+Let Magic find a scream
+= Deja que Magia encuentre un grito
+Let Magic find a whisper
+= Deja que Magia encuentre un susurro
+Let the app fix it
+= Que lo arregle la app
+Let's go!
+= ¡Vamos!
+Let's make some subtitles
+= Vamos a hacer subtítulos
+Light up each word as it is said
+= Iluminar cada palabra cuando se dice
+Line length
+= Largo de línea
+Lines without a name belong to the name before them
+= Las líneas sin nombre son del nombre anterior
+Linked
+= Conectado
+Listen
+= Escuchar
+Listen for sounds
+= Buscar sonidos
+Listen to my video and add them all
+= Escuchar mi video y añadirlos todos
+Listening a second time, to find words that may be wrong
+= Escuchando por segunda vez para encontrar palabras que pueden estar mal
+Load or drop a video here to see your subtitles on it
+= Carga o suelta un video aquí para ver tus subtítulos en él
+Load video
+= Cargar video
+Load your video
+= Carga tu video
+Load your video to time subtitles against it
+= Carga tu video para ajustar los tiempos
+Long, two rows
+= Largo, dos filas
+Look
+= Aspecto
+Look for a new version
+= Buscar una versión nueva
+Look for a new version when the app starts
+= Buscar una versión nueva al abrir la app
+Look through them, and Ctrl+Z takes them all away.
+= Revísalos, y Ctrl+Z los quita todos.
+Looong
+= Laaargo
+Looong words, like NOOOOO
+= Palabras laaargas, como NOOOOO
+Lyrics for a song
+= Letra para una canción
+Make 10 000 subtitles
+= Haz 10 000 subtítulos
+Make 100 subtitles
+= Haz 100 subtítulos
+Make 1000 subtitles
+= Haz 1000 subtítulos
+Make a copy
+= Hacer una copia
+Make a file for YouTube or an SRT file
+= Hacer un archivo para YouTube o un archivo SRT
+Make my song
+= Hacer mi canción
+Make my subtitles
+= Hacer mis subtítulos
+Make my subtitles: the words, the people, the songs, the screaming and the sounds, all by itself.
+= Hacer mis subtítulos: las palabras, las personas, las canciones, los gritos y los sonidos, sin ayuda.
+Make the subtitles of 10 songs
+= Haz los subtítulos de 10 canciones
+Make the subtitles of a song
+= Haz los subtítulos de una canción
+Make the text jump around
+= Hacer saltar el texto
+Marathon
+= Maratón
+Mini player: a small video that stays on top of your other windows
+= Mini reproductor: un video pequeño que se queda encima de tus otras ventanas
+Name
+= Nombre
+Names
+= Nombres
+Names gives each person a look.
+= Nombres le da un aspecto a cada persona.
+Names often are not, so look at each one.
+= Los nombres a menudo no están, así que mira cada uno.
+New
+= Nuevo
+New files start with
+= Los archivos nuevos empiezan con
+New in this version
+= Nuevo en esta versión
+Next
+= Siguiente
+Nice to see you again!
+= ¡Qué bueno verte otra vez!
+Nice!
+= ¡Genial!
+Night owl
+= Búho nocturno
+No karaoke
+= Sin karaoke
+No mistakes found.
+= No hay errores.
+None
+= Ninguno
+Normal subtitles
+= Subtítulos normales
+Normal, one row
+= Normal, una fila
+Not found
+= No se encontró
+Not now
+= Ahora no
+Notes
+= Notas
+nothing
+= nada
+Nothing is sent by itself.
+= Nada se envía solo.
+Nothing was changed.
+= No se cambió nada.
+On air
+= En el aire
+On the selected subtitle
+= En el subtítulo seleccionado
+One is secret.
+= Una es secreta.
+Only this one
+= Solo este
+Only want some?
+= ¿Solo quieres algunos?
+Opacity
+= Opacidad
+Open
+= Abrir
+Open .ass, .srt, .vtt, .sbv, .ytt or .txt (Ctrl+O)
+= Abrir .ass, .srt, .vtt, .sbv, .ytt o .txt (Ctrl+O)
+Open folder
+= Abrir carpeta
+Open my last file when the app starts
+= Abrir mi último archivo al abrir la app
+Open my subtitles
+= Abrir mis subtítulos
+Or choose more yourself
+= O elige más tú
+Or click one, to put it where the video is now:
+= O haz clic en uno para ponerlo donde está el video ahora:
+Or did they say
+= O dijeron
+Or play a YouTube link
+= O reproduce un enlace de YouTube
+Or write them yourself
+= O escríbelos tú
+Other languages
+= Otros idiomas
+Panels slide in and colors change softly
+= Los paneles se deslizan y los colores cambian suavemente
+Paste the link of a video.
+= Pega el enlace de un video.
+Pick a color once
+= Elige un color una vez
+Pick a video, and the app writes everything by itself
+= Elige un video y la app lo escribe todo
+Pick a word that another whisper heard
+= Elige una palabra que oyó otro whisper
+Pick one, you can always change your mind.
+= Elige una, siempre puedes cambiar de idea.
+Pick the language.
+= Elige el idioma.
+Pick the right word
+= Elige la palabra correcta
+Play
+= Reproducir
+Play a part where this person talks
+= Reproducir una parte donde habla esta persona
+Play a YouTube link
+= Reproducir un enlace de YouTube
+Play a YouTube link in the editor
+= Reproduce un enlace de YouTube en el editor
+Play a YouTube link next to your subtitles.
+= Reproducir un enlace de YouTube al lado de tus subtítulos.
+Play line
+= Oír línea
+Play only the selected subtitle (Ctrl+L)
+= Reproducir solo el subtítulo seleccionado (Ctrl+L)
+Play or pause (Ctrl+Space)
+= Reproducir o pausar (Ctrl+Espacio)
+Play somebody, write the name, and choose the look.
+= Escucha a alguien, escribe su nombre y elige el aspecto.
+Point at one to see its effect, click to use it
+= Apunta a uno para ver su efecto, haz clic para usarlo
+Position
+= Posición
+Presets
+= Aspectos
+Presets are ready-made looks with effects.
+= Los aspectos son estilos listos con efectos.
+Press Ctrl+Z to bring them back.
+= Pulsa Ctrl+Z para recuperarlos.
+Press Names to say who they are, and I know their voices next time.
+= Pulsa Nombres para decir quiénes son, y la próxima vez conozco sus voces.
+Press play and look.
+= Dale a reproducir y mira.
+Press play!
+= ¡Dale a reproducir!
+Press Save to keep it.
+= Pulsa Guardar para conservarlo.
+Press the magic button
+= Pulsa el botón mágico
+Pull the edge under the video up to get it back.
+= Tira hacia arriba del borde bajo el video para recuperarlo.
+Put 10 sound words in one file
+= Pon 10 palabras de sonido en un archivo
+Put a - in front of the selected subtitles, to show that another person starts talking.
+= Poner un - delante de los subtítulos seleccionados, para mostrar que habla otra persona.
+Put a - in front when another person starts talking
+= Poner un - delante cuando empieza a hablar otra persona
+Put it in a new file, so this one stays as it is
+= Ponerlo en un archivo nuevo, para que este se quede como está
+Put it on YouTube
+= Ponlo en YouTube
+Make dark karaoke words easier to read
+= Hacer más legibles las palabras oscuras del karaoke
+Put long ones in two rows
+= Poner los largos en dos filas
+Put music notes on the selected subtitles, around selected words, or at the cursor
+= Poner notas musicales en los subtítulos seleccionados, alrededor de palabras o en el cursor
+Put the app in another folder.
+= Poner la app en otra carpeta.
+Put the subtitles into another language, with their colors and times
+= Pasar los subtítulos a otro idioma, con sus colores y tiempos
+Put the text colors in the SRT file
+= Poner los colores del texto en el archivo SRT
+Put them in this folder
+= Ponerlos en esta carpeta
+Quality
+= Calidad
+Ready-made looks for the selected subtitles
+= Aspectos listos para los subtítulos seleccionados
+Red, green and blue copies slide together at the start and apart at the end
+= Copias en rojo, verde y azul se juntan al principio y se separan al final
+Redo (Ctrl+Y)
+= Rehacer (Ctrl+Y)
+Remove colors and formatting from the selection
+= Quitar colores y formato de la selección
+Repair spaces, and "i" that should be "I"
+= Arreglar los espacios, y la "i" que debería ser "I"
+Replace
+= Reemplazar
+Replace all
+= Reemplazar todo
+Replace it in every subtitle
+= Reemplazarlo en todos los subtítulos
+Replace the lines I have now (Undo brings them back)
+= Reemplazar las líneas que tengo ahora (Deshacer las recupera)
+Replace this one and go to the next
+= Reemplazar este e ir al siguiente
+Report a bug
+= Informar de un error
+Reset
+= Restablecer
+Reveal or highlight words one after another
+= Mostrar o resaltar las palabras una tras otra
+RGB split
+= Separación RGB
+Run the setup file to install it.
+= Abre el archivo de instalación para instalarla.
+Same capital letters
+= Mismas mayúsculas
+Save
+= Guardar
+Save a file after midnight
+= Guarda un archivo después de medianoche
+Save as a file
+= Guardar como archivo
+Save in
+= Guardar en
+Save in the format shown on the right (Ctrl+S)
+= Guardar en el formato de la derecha (Ctrl+S)
+Save keeps everything, so you can go on tomorrow.
+= Guardar lo conserva todo, así que puedes seguir mañana.
+Save styles
+= Guardar estilos
+Save subtitles
+= Guardar subtítulos
+Save the look of the selected subtitle as a preset
+= Guardar el aspecto del subtítulo seleccionado
+Save this look
+= Guardar este aspecto
+Save your first subtitle file
+= Guarda tu primer archivo de subtítulos
+Save your work
+= Guarda tu trabajo
+Screaming in ALL CAPS, and it shakes
+= Gritos en MAYÚSCULAS, y tiemblan
+Scroll the mouse wheel to nudge by 0.1 s.
+= Gira la rueda del ratón para mover 0.1 s.
+second try
+= segundo intento
+Seconds
+= Dura (s)
+Secret
+= Secreto
+Select a line, hold Shift and click the right one.
+= Selecciona una línea, mantén Shift y haz clic en el correcto.
+Select a word and click a color, and only that word gets it.
+= Selecciona una palabra y haz clic en un color, y solo esa palabra lo recibe.
+Select lines, then click the color of who is talking.
+= Selecciona líneas y haz clic en el color de quien habla.
+Selected text
+= Texto elegido
+Set
+= Aquí
+Settings
+= Ajustes
+Settings (Ctrl+,)
+= Ajustes (Ctrl+,)
+Shake
+= Temblor
+Shake strength
+= Fuerza del temblor
+Shhh
+= Shhh
+Short, about 4 words (good for karaoke)
+= Corto, unas 4 palabras (bueno para karaoke)
+Show a box
+= Mostrar una caja
+Show a box behind the text
+= Mostrar una caja detrás del texto
+Show both languages on the video, and on YouTube too
+= Mostrar los dos idiomas en el video, y también en YouTube
+Show it with pictures
+= Mostrarlo con imágenes
+Show me around
+= Enséñame la app
+Show the Advanced Sub Station Alpha codes
+= Mostrar los códigos de Advanced Sub Station Alpha
+Show the colored line at the top
+= Mostrar la línea de colores arriba
+Show the sound of the video on the timeline
+= Mostrar el sonido del video en la línea de tiempo
+Show the start page when the app starts
+= Mostrar la página de inicio al abrir la app
+Show the text from before the translation next to it
+= Mostrar al lado el texto de antes de la traducción
+Show the tutorial
+= Mostrar el tutorial
+Show the tutorial (F1)
+= Mostrar el tutorial (F1)
+Show the whole video (Ctrl+0)
+= Mostrar el video entero (Ctrl+0)
+Show this page when the app starts
+= Mostrar esta página al abrir la app
+Side by side
+= Lado a lado
+Smaller (Ctrl and -).
+= Más pequeño (Ctrl y -).
+So that "cat" isn't found in "catch"
+= Para que "sol" no se encuentre en "solo"
+So that "Hello" and "hello" are different
+= Para que "Sueño" y "sueño" sean distintos
+Soft shadow
+= Sombra suave
+Something doesn't work?
+= ¿Algo no funciona?
+Something went wrong
+= Algo salió mal
+Song
+= Canción
+Songs with ♪ and words that light up
+= Canciones con ♪ y palabras que se iluminan
+Sound from
+= Sonido de
+Sound words writes things like [door slams], and can find them in your video by itself.
+= Sonidos escribe cosas como [door slams], y puede encontrarlos en tu video.
+Sounds like [door slams]
+= Sonidos como [door slams]
+Space on your drive
+= Espacio en tu disco
+Speech files
+= Archivos de voz
+Speech to text
+= Voz a texto
+Speech to text can time them to the voice in your video.
+= Voz a texto puede ajustarlos a la voz de tu video.
+Speech to text can time them to the voice.
+= Voz a texto puede ajustarlos a la voz.
+Speech to text has all the choices for listening to a video.
+= Voz a texto tiene todas las opciones para escuchar un video.
+Speech to text listens to this one.
+= Voz a texto escucha este.
+Spelling
+= Ortografía
+Spelling finds wrong words.
+= Ortografía encuentra palabras mal escritas.
+Start a new file (Ctrl+N)
+= Empezar un archivo nuevo (Ctrl+N)
+Start this line at the playhead (F7)
+= Empezar esta línea en la posición actual (F7)
+Starting
+= Empezando
+Starting to listen for who is talking
+= Empezando a escuchar quién habla
+Stopped.
+= Detenido.
+Stopping
+= Deteniendo
+Strength
+= Fuerza
+Styles
+= Estilos
+Subtitle machine
+= Máquina de subtítulos
+Subtitles for a video
+= Subtítulos para un video
+Subtitles that use it stay as they are.
+= Los subtítulos que lo usan se quedan como están.
+Take overlaps away
+= Quitar solapes
+Take the names out of the text
+= Quitar los nombres del texto
+Take the notes away
+= Quitar las notas
+Tell me when I earn one
+= Avísame cuando gane una
+Tell us!
+= ¡Cuéntanos!
+Text
+= Texto
+Text and times, for most programs (.srt)
+= Texto y tiempos, para la mayoría de programas (.srt)
+Text color
+= Color del texto
+Text size.
+= Tamaño del texto.
+Thanks to
+= Gracias a
+That is where another person starts talking.
+= Ahí empieza a hablar otra persona.
+That's all!
+= ¡Eso es todo!
+The app is called ColorSubs now.
+= Ahora la app se llama ColorSubs.
+The app listens to this subtitle again, in another way, and writes it new
+= La app escucha este subtítulo otra vez, de otra manera, y lo escribe de nuevo
+The app listens when each word is sung.
+= La app escucha cuándo se canta cada palabra.
+The app remembers it for all your videos.
+= La app lo recuerda para todos tus videos.
+The app remembers the voices and knows them again in your next videos.
+= La app recuerda las voces y las reconoce en tus próximos videos.
+The app writes finished subtitles for the whole video.
+= La app escribe subtítulos terminados para todo el video.
+The app writes the words of the song and listens when each one is sung.
+= La app escribe la letra de la canción y escucha cuándo se canta cada palabra.
+The arrows on the right show the video on the whole screen.
+= Las flechas de la derecha muestran el video en toda la pantalla.
+The big ones
+= Los grandes
+The brackets come by themselves.
+= Los corchetes se ponen solos.
+The button next to the colors is for when you only want some.
+= El botón al lado de los colores es para cuando solo quieres algunos.
+The color of the subtitle shines around the video
+= El color del subtítulo brilla alrededor del video
+The color to change to
+= El color al que cambiar
+The colored dots are for videos where many people talk: one color for each person.
+= Los puntos de colores son para videos donde habla mucha gente: un color para cada persona.
+The colors show on the video itself, not in Studio.
+= Los colores se ven en el propio video, no en Studio.
+The edges light up near the mouse
+= Los bordes se iluminan cerca del ratón
+The file type used by Save
+= El tipo de archivo que usa Guardar
+The first seven are YouTube's own fonts.
+= Las siete primeras son las letras de YouTube.
+The first time it downloads what it needs.
+= La primera vez descarga lo que necesita.
+The green button at the top updates whenever you want.
+= El botón verde de arriba actualiza cuando quieras.
+The last action didn't finish.
+= La última acción no terminó.
+The light moves with the sound of the video
+= La luz se mueve con el sonido del video
+The look I use now
+= El aspecto que uso ahora
+The marks are gone.
+= Las marcas se han quitado.
+The mouse wheel does it too.
+= La rueda del ratón también sirve.
+The name of another person
+= El nombre de otra persona
+The names are out of the text, and the file still knows them.
+= Los nombres ya no están en el texto, y el archivo aún los conoce.
+The next one (Enter)
+= El siguiente (Enter)
+The one before (Shift+Enter)
+= El anterior (Shift+Enter)
+The ones below them are special letters that look like another font.
+= Las de abajo son letras especiales que parecen otra fuente.
+The other one stays as it was.
+= El otro se quedó como estaba.
+The preview and export handle them.
+= La vista previa y la exportación los usan.
+The strip at the bottom is the whole video.
+= La franja de abajo es el video entero.
+The style I use now
+= El estilo que uso ahora
+The subtitles you have now are replaced, and Ctrl+Z brings them back.
+= Los subtítulos que tienes ahora se reemplazan, y Ctrl+Z los recupera.
+The text box is hidden.
+= El cuadro de texto está oculto.
+The text gets bigger in the first half second.
+= El texto crece durante el primer medio segundo.
+The two buttons at the bottom right write it down for you.
+= Los dos botones de abajo a la derecha lo apuntan por ti.
+The update didn't work
+= La actualización no funcionó
+The video comes back by itself when you open the file again.
+= El video vuelve solo cuando abres el archivo otra vez.
+The video plays here with your subtitles on it, so you see how they will look on YouTube.
+= El video se reproduce aquí con tus subtítulos, así ves cómo quedarán en YouTube.
+The video shows them in this font.
+= El video los muestra con esta letra.
+The waves show where somebody talks.
+= Las ondas muestran dónde habla alguien.
+The whole video.
+= El video entero.
+The word is right.
+= La palabra está bien.
+The words
+= Las palabras
+The words, the people, the songs and the sounds,
+= Las palabras, las personas, las canciones y los sonidos,
+Then show me these, so I can choose
+= Luego enséñamelos, para poder elegir
+There are 20 of them behind the star at the bottom right.
+= Hay 20 detrás de la estrella de abajo a la derecha.
+There is more to find: Find, music notes, the mini player, and new looks for the app behind the gear, like liquid glass.
+= Hay más por descubrir: Buscar, notas musicales, el mini reproductor y nuevos aspectos para la app detrás del engranaje, como cristal líquido.
+There is no picture or sound in this file.
+= No hay imagen ni sonido en este archivo.
+There is nothing to fix!
+= ¡No hay nada que arreglar!
+These names are in front of your subtitles.
+= Estos nombres están delante de tus subtítulos.
+These people talk in your video.
+= Estas personas hablan en tu video.
+They find more mistakes.
+= Encuentran más errores.
+This app stands on free work of other people.
+= Esta app existe gracias al trabajo gratuito de otras personas.
+This copy isn't installed.
+= Esta copia no está instalada.
+This file can't be opened
+= Este archivo no se puede abrir
+This is a copy for the preview, because Windows can't play the video itself.
+= Es una copia para la vista previa, porque Windows no puede reproducir el video.
+This is a new file, so save it.
+= Es un archivo nuevo, así que guárdalo.
+This is the whole report
+= Este es el informe completo
+This isn't the link of a YouTube video.
+= Este no es el enlace de un video de YouTube.
+This line uses codes the buttons can't show, so edit it here.
+= Esta línea usa códigos que los botones no pueden mostrar, así que edítala aquí.
+This shows you how to make colored subtitles for YouTube.
+= Aquí ves cómo hacer subtítulos de colores para YouTube.
+This turns them on only for this app.
+= Esto las activa solo para esta app.
+This video has more than one sound.
+= Este video tiene más de un sonido.
+Three big buttons, and off you go.
+= Tres botones grandes, y a empezar.
+Throw it away
+= Tirarlo
+Throw out empty ones and doubles
+= Quitar los vacíos y los dobles
+Time the words of my subtitles to the voice
+= Ajustar las palabras de mis subtítulos a la voz
+Tip: drag the subtitle on the video to put it anywhere
+= Consejo: arrastra el subtítulo en el video para ponerlo donde quieras
+To hear this one in the preview, the app makes a small copy first.
+= Para oír este en la vista previa, la app hace primero una copia pequeña.
+To swap the colors of two people, hold Shift and click.
+= Para intercambiar los colores de dos personas, mantén Shift y haz clic.
+Too fast to read
+= Demasiado rápido para leer
+Translate into 10 languages at once
+= Traduce a 10 idiomas a la vez
+Translate puts your subtitles into another language, with their colors and times.
+= Traducir pasa tus subtítulos a otro idioma, con sus colores y tiempos.
+Translate to
+= Traducir a
+Translate to all languages
+= Traducir a todos los idiomas
+Translating
+= Traduciendo
+Try again
+= Otra vez
+Turn the music down first, to hear the singer better
+= Bajar primero la música, para oír mejor al cantante
+Turn the music down first, to hear the voices better
+= Bajar primero la música, para oír mejor las voces
+Two more whispers can check the words.
+= Otros dos whispers pueden revisar las palabras.
+Two more whispers check the words (a lot slower)
+= Otros dos whispers revisan las palabras (mucho más lento)
+Two more whispers check the words, so you can pick the right one
+= Otros dos whispers revisan las palabras, para que elijas la correcta
+Underline (Ctrl+U)
+= Subrayado (Ctrl+U)
+Undo (Ctrl+Z)
+= Deshacer (Ctrl+Z)
+Update
+= Actualizar
+Update now
+= Actualizar ahora
+Updates
+= Actualizaciones
+Use 10 different presets
+= Usa 10 aspectos diferentes
+Use the subtitles I have now
+= Usar los subtítulos que tengo ahora
+Version
+= Versión
+Video copies
+= Copias de videos
+Video loaded.
+= Video cargado.
+VLC and some other players show them.
+= VLC y algunos otros reproductores los muestran.
+Want your work back?
+= ¿Quieres recuperar tu trabajo?
+Warming up
+= Calentando
+Watch it
+= Míralo
+What did you click right before it?
+= ¿En qué hiciste clic justo antes?
+What do you want to make?
+= ¿Qué quieres hacer?
+What should it be called?
+= ¿Cómo se debe llamar?
+What should the app be able to do?
+= ¿Qué debería poder hacer la app?
+What to do
+= Qué hacer
+What went wrong?
+= ¿Qué salió mal?
+What would you use it for?
+= ¿Para qué lo usarías?
+What's new
+= Novedades
+When a word is sung
+= Cuando se canta una palabra
+When it opens, it asks what you want to make.
+= Cuando se abre, te pregunta qué quieres hacer.
+Where a color goes
+= A dónde va un color
+Where they are shown
+= Dónde se muestran
+Where they heard something else, you can pick the right word.
+= Donde oyeron otra cosa, puedes elegir la palabra correcta.
+Which sounds should it look for?
+= ¿Qué sonidos debe buscar?
+Whispering in small, soft letters
+= Susurros en letras pequeñas y suaves
+WhisperX finds when each word is said.
+= WhisperX averigua cuándo se dice cada palabra.
+Who is talking, and is it right?
+= ¿Quién habla, y está bien?
+Whole folder
+= Carpeta entera
+Whole words only
+= Solo palabras completas
+Who's who
+= Quién es quién
+Windows can only play the normal sound of a video.
+= Windows solo puede reproducir el sonido normal de un video.
+Windows can't play it, so the app makes a copy for the preview.
+= Windows no puede reproducirlo, así que la app hace una copia para la vista previa.
+With nothing selected, the whole line changes.
+= Sin nada seleccionado, cambia toda la línea.
+With the two extra whispers it takes a lot longer.
+= Con los dos whispers extra tarda mucho más.
+With your colors and effects (.ytt)
+= Con tus colores y efectos (.ytt)
+Without a selection, the whole subtitle does.
+= Sin selección, cambia todo el subtítulo.
+Word times are an even guess.
+= Los tiempos de las palabras son una estimación.
+Word times are only estimated, so karaoke won't follow the voice exactly.
+= Los tiempos de las palabras son estimados, así que el karaoke no seguirá la voz exactamente.
+Words for sounds, like [door slams] or [sighs]
+= Palabras para sonidos, como [door slams] o [sighs]
+Words that look wrong
+= Palabras que parecen mal
+World tour
+= Vuelta al mundo
+Write "Blitz: Hello", and the subtitle gets the look of Blitz.
+= Escribe "Blitz: Hola", y el subtítulo recibe el aspecto de Blitz.
+Write "Blitz: Hello", or tell it who talks in your video, and it knows the voice next time.
+= Escribe "Blitz: Hola", o dile quién habla en tu video, y la próxima vez conoce la voz.
+Write it down
+= Apúntala
+Write subtitles from the speech
+= Escribir subtítulos a partir de la voz
+Write subtitles from the voice in your video, with or without karaoke (Ctrl+T)
+= Escribir subtítulos a partir de la voz de tu video, con o sin karaoke (Ctrl+T)
+Write them myself
+= Los escribo yo
+Writing down the words on your graphics card
+= Escribiendo las palabras en tu tarjeta gráfica
+Written new.
+= Escrito de nuevo.
+Wrong color?
+= ¿Color equivocado?
+You already have a preset with this name.
+= Ya tienes un aspecto con este nombre.
+You can also drag a subtitle on the video to put it somewhere else.
+= También puedes arrastrar un subtítulo en el video para ponerlo en otro sitio.
+You can also paste a link with Ctrl+V.
+= También puedes pegar un enlace con Ctrl+V.
+You can also play a YouTube link: click YouTube (or the chain) under the video.
+= También puedes reproducir un enlace de YouTube: haz clic en YouTube (o en la cadena) debajo del video.
+You can go on working, and your video isn't changed.
+= Puedes seguir trabajando, y tu video no cambia.
+You can go on, and Ctrl+Z takes back what looks odd.
+= Puedes seguir, y Ctrl+Z deshace lo que se vea raro.
+You can look at it again any time with the ?
+= Puedes verlo otra vez cuando quieras con el ?
+You can save your own there too.
+= También puedes guardar los tuyos ahí.
+You can stop at any time, and the finished ones stay.
+= Puedes parar cuando quieras, y los terminados se quedan.
+You can type the right word yourself.
+= Puedes escribir tú la palabra correcta.
+You find it under My presets in all your videos.
+= Lo encuentras en Mis aspectos en todos tus videos.
+You found it!
+= ¡La encontraste!
+You found the secret one!
+= ¡Encontraste la secreta!
+You have a great idea?
+= ¿Tienes una gran idea?
+You have an idea for the app?
+= ¿Tienes una idea para la app?
+You keep typing normal letters.
+= Tú sigues escribiendo letras normales.
+Your colors, looks and karaoke stay, and one Ctrl+Z brings everything back.
+= Tus colores, aspectos y karaoke se quedan, y un Ctrl+Z lo recupera todo.
+Your last files
+= Tus últimos archivos
+Your own file isn't changed, and you can go on working.
+= Tu archivo no cambia, y puedes seguir trabajando.
+Your own file isn't changed.
+= Tu archivo no cambia.
+Your subtitles are fine.
+= Tus subtítulos están bien.
+Your subtitles are ready!
+= ¡Tus subtítulos están listos!
+Your subtitles aren't in it, and the names of your files, your PC and you are taken out.
+= Tus subtítulos no están dentro, y se quitan los nombres de tus archivos, de tu PC y el tuyo.
+Your subtitles stay, and the sounds come in between, like [door slams].
+= Tus subtítulos se quedan, y los sonidos van en medio, como [door slams].
+Your translation is ready!
+= ¡Tu traducción está lista!
+Your version still works.
+= Tu versión sigue funcionando.
+Your words and their places stay.
+= Tus palabras y su lugar se quedan.
+Your work is back.
+= Tu trabajo ha vuelto.
+Your work is safe.
+= Tu trabajo está a salvo.
+YouTube can't go below 75%.
+= YouTube no puede bajar del 75%.
+YouTube's four caption edge effects
+= Los cuatro efectos de borde de YouTube
+Edge
+= Borde
+End
+= Fin
+Magic
+= Magia
+SRT file
+= Archivo SRT
+Sound words
+= Sonidos
+Start
+= Inicio
+Style
+= Estilo
+Translate
+= Traducir
+Words
+= Palabras
+in
+= entra
+out
+= sale
+Before:
+= Antes:
+Version {0}
+= Versión {0}
+Version {0} is ready!
+= ¡La versión {0} está lista!
+Update to {0}
+= Actualizar a {0}
+It took {0}.
+= Tardó {0}.
+All of {0}
+= Todo de {0}
+These {#0}
+= Estos {#0}
+A color now goes to everything {0} says.
+= Ahora un color va a todo lo que dice {0}.
+{#0} subtitles of {1} have it now.
+= {#0} subtítulos de {1} lo tienen ahora.
+{#0} subtitles have it now.
+= {#0} subtítulos lo tienen ahora.
+Click "{0}" next to the colors.
+= Haz clic en "{0}" al lado de los colores.
+{#0} place to check, where I wasn't sure if I heard it right
+= {#0} sitio por revisar, donde no estaba segura de oír bien
+{#0} places to check, where I wasn't sure if I heard it right
+= {#0} sitios por revisar, donde no estaba segura de oír bien
+Is it "{0}"? {#1} left
+= ¿Es "{0}"? Quedan {#1}
+{#0} left
+= Quedan {#0}
+{#0} lines
+= {#0} líneas
+1 line
+= 1 línea
+{#0} lines deleted.
+= {#0} líneas borradas.
+Saved {0}
+= Guardado: {0}
+Exported {0}
+= Exportado: {0}
+Opened {0} with its video.
+= {0} abierto con su video.
+Fixed {#0} words.
+= {#0} palabras arregladas.
+Fixed {#0} word.
+= {#0} palabra arreglada.
+Fix {#0} words
+= Arreglar {#0} palabras
+Fix {#0} word
+= Arreglar {#0} palabra
+Fix {#0} subtitles
+= Arreglar {#0} subtítulos
+Fix {#0} subtitle
+= Arreglar {#0} subtítulo
+{#0} words aren't in the dictionary.
+= {#0} palabras no están en el diccionario.
+{#0} word isn't in the dictionary.
+= {#0} palabra no está en el diccionario.
+{#0} times
+= {#0} veces
+New badge: {0}
+= Insignia nueva: {0}
+{#0} new badges!
+= ¡{#0} insignias nuevas!
+{#0} of {#1} badges, and {#2} subtitles made
+= {#0} de {#1} insignias, y {#2} subtítulos hechos
+{#0} of {#1}
+= {#0} de {#1}
+Translated {#0} subtitles to {1}.
+= {#0} subtítulos traducidos a {1}.
+Translate to {#0} languages
+= Traducir a {#0} idiomas
+{#0} translations are ready
+= {#0} traducciones están listas
+Downloading {0}: {1} of {2}
+= Descargando {0}: {1} de {2}
+The first start downloads {0}.
+= La primera vez descarga {0}.
+Getting {0}, {#1} of about {#2} MB
+= Bajando {0}, {#1} de unos {#2} MB
+Setting up, only this once.
+= Preparando todo, solo esta vez.
+{0}, about {1} left
+= {0}, quedan unos {1}
+{0}, almost done
+= {0}, casi listo
+{0}, finding out how long it takes
+= {0}, averiguando cuánto tarda
+Done!
+= ¡Listo!
+{#0} subtitles with {1}.
+= {#0} subtítulos con {1}.
+Make all {#0}
+= Hacer los {#0}
+{#0} videos: {1}
+= {#0} videos: {1}
+{#0} videos are done
+= {#0} videos están listos
+{0} is on the video now.
+= {0} está ahora en el video.
+This one belongs to {0} now.
+= Este es de {0} ahora.
+Welcome to {0}!
+= ¡Bienvenido a {0}!
+Another language
+= Otro idioma
+Language of the app
+= Idioma de la app
+The app speaks {0} when it starts again.
+= La app habla {0} cuando se abra otra vez.
+Start again now
+= Abrir otra vez ahora
+Stop checking
+= Dejar de revisar
+Getting ready
+= Preparando
+Get it
+= Descargarlo
+Turning the music down
+= Bajando la música
+Listening for sounds
+= Buscando sonidos
+Finding out the language
+= Averiguando el idioma
+Finding out who says what
+= Averiguando quién dice qué
+Matching every word to the voice
+= Ajustando cada palabra a la voz
+Getting ready to time the words
+= Preparando los tiempos de las palabras
+Listening to the voices
+= Escuchando las voces
+Opening the translator
+= Abriendo el traductor
+Leave it, or type a word
+= Dejarla, o escribe una palabra
+Leave it
+= Dejarla
+whisper.cpp checks the words
+= whisper.cpp revisa las palabras
+large-v3 checks the words
+= large-v3 revisa las palabras
+"{0}" was saved.
+= "{0}" se guardó.
+Your song is ready: {#0} lines, and each word lights up when it is sung.
+= Tu canción está lista: {#0} líneas, y cada palabra se ilumina cuando se canta.
+Untitled - {0}
+= Sin título - {0}
+Good! {#0} left
+= ¡Bien! Quedan {#0}
+My presets
+= Mis aspectos
+Simple
+= Simple
+Color blends
+= Mezclas de color
+Voices and moods
+= Voces y emociones
+People
+= Personas
+Animals
+= Animales
+At home
+= En casa
+Crashes and fights
+= Choques y peleas
+On the road
+= En la calle
+Weather and nature
+= Clima y naturaleza
+Music
+= Música
+Your own
+= Los tuyos
+Voiceover
+= Voz en off
+Voiceover is ready!
+= ¡La voz en off está lista!
+Talk over your video with your own voice
+= Habla sobre tu vídeo con tu propia voz
+Record or stop (R)
+= Grabar o parar (R)
+Delete recording
+= Borrar grabación
+Deletes the recording at this place of the video
+= Borra la grabación en este punto del vídeo
+Save my voice
+= Guardar mi voz
+A sound file with only your voice, as long as the video.
+= Un archivo de sonido solo con tu voz, tan largo como el vídeo.
+YouTube can use it as another language.
+= YouTube puede usarlo como otro idioma.
+Save the video
+= Guardar el vídeo
+The video with your voice in it
+= El vídeo con tu voz
+Make my voice clearer
+= Hacer mi voz más clara
+Less noise, and always equally loud
+= Menos ruido y siempre igual de alto
+I wear headphones
+= Llevo auriculares
+Then you hear the video while you talk.
+= Así oyes el vídeo mientras hablas.
+Without headphones it would be in your recording.
+= Sin auriculares se oiría en tu grabación.
+Only the chosen subtitle
+= Solo el subtítulo elegido
+Records one subtitle again.
+= Graba otra vez un subtítulo.
+It starts a moment before it, and stops by itself.
+= Empieza un momento antes y se para solo.
+The sound of the video
+= El sonido del vídeo
+Off
+= Apagado
+Quieter while I talk
+= Más bajo mientras hablo
+Normal
+= Normal
+Voiceover needs the video as a file.
+= La voz en off necesita el vídeo como archivo.
+It can't put your voice into a YouTube link.
+= No puede poner tu voz en un enlace de YouTube.
+Load a video first.
+= Carga primero un vídeo.
+Then you can talk over it.
+= Después puedes hablar encima.
+Normal microphone
+= Micrófono normal
+Save the song
+= Guardar la canción
+That was too short.
+= Eso fue demasiado corto.
+Nothing was heard.
+= No se oyó nada.
+Is this the right microphone, and is it switched on?
+= ¿Es el micrófono correcto y está encendido?
+In the Windows settings under Privacy, Microphone, apps must be allowed to use it.
+= En la configuración de Windows, en Privacidad, Micrófono, las aplicaciones deben tener permiso para usarlo.
+Recorded!
+= ¡Grabado!
+Press play to hear it with the video.
+= Pulsa reproducir para oírlo con el vídeo.
+The recording can't be kept: {0}
+= No se puede guardar la grabación: {0}
+Delete this recording?
+= ¿Borrar esta grabación?
+It starts at {0} and is {#1} seconds long.
+= Empieza en {0} y dura {#1} segundos.
+It can't be brought back.
+= No se puede recuperar.
+Keep it
+= Conservarla
+Deleted.
+= Borrado.
+Get ready
+= Prepárate
+Recording.
+= Grabando.
+Say what you want!
+= ¡Di lo que quieras!
+Press the red button and talk.
+= Pulsa el botón rojo y habla.
+With subtitles you also see here what to say.
+= Con subtítulos también ves aquí qué decir.
+No more subtitles after this.
+= No hay más subtítulos después.
+Say it now
+= Dilo ahora
+Your voice
+= Tu voz
+Not recorded yet
+= Aún sin grabar
+In {#0} seconds
+= En {#0} segundos
+Press the red button.
+= Pulsa el botón rojo.
+After 3, 2, 1 the video starts, and you talk.
+= Después de 3, 2, 1 empieza el vídeo y tú hablas.
+Save the video with my voice
+= Guardar el vídeo con mi voz
+Save the song with my voice
+= Guardar la canción con mi voz
+Choose another name, so your video stays as it is.
+= Elige otro nombre, para que tu vídeo quede como está.
+Only your voice, as long as the video.
+= Solo tu voz, tan larga como el vídeo.
+In YouTube Studio you can add it as another language.
+= En YouTube Studio puedes añadirla como otro idioma.
+The picture stays exactly as it is.
+= La imagen queda exactamente como está.
+Only the sound is new.
+= Solo el sonido es nuevo.
+The first time it downloads {0}.
+= La primera vez descarga {0}.
+Writing your voice
+= Escribiendo tu voz
+Reading the sound of the video
+= Leyendo el sonido del vídeo
+Putting your voice in
+= Añadiendo tu voz
+Saving the video
+= Guardando el vídeo
+The video couldn't be saved. {0}
+= No se pudo guardar el vídeo. {0}
+Another program is using the microphone right now.
+= Otro programa está usando el micrófono ahora.
+There is no microphone.
+= No hay micrófono.
+Plug one in and try again.
+= Conecta uno e inténtalo de nuevo.
+Windows doesn't let the app use the microphone ({#0}).
+= Windows no deja que la aplicación use el micrófono ({#0}).
+Look in the Windows settings under Privacy, Microphone.
+= Mira en la configuración de Windows, en Privacidad, Micrófono.
+Talk over your video
+= Habla sobre tu vídeo
+Voiceover records your own voice while the video plays.
+= La voz en off graba tu propia voz mientras se reproduce el vídeo.
+Your subtitles show you what to say and when.
+= Tus subtítulos te muestran qué decir y cuándo.
+Then you save the video with your voice in it, or only your voice.
+= Después guardas el vídeo con tu voz, o solo tu voz.
+Talk over your video with your own voice!
+= ¡Habla sobre tu vídeo con tu propia voz!
+Press the red button, and your subtitles show you what to say and when.
+= Pulsa el botón rojo y tus subtítulos te muestran qué decir y cuándo.
+Then save the video with your voice in it.
+= Después guarda el vídeo con tu voz.
+Dream subtitles have a new name and twice as many people.
+= Los subtítulos Dream tienen un nombre nuevo y el doble de personas.
+The + next to the dots shows all 14 colors, and words that light up are easy to read now.
+= El + junto a los puntos muestra los 14 colores, y las palabras que se iluminan ahora se leen bien.
+Microphone
+= Micrófono
+Record
+= Grabar
+Stop
+= Parar
+Close voiceover
+= Cerrar la voz en off
+Your projects
+= Tus proyectos
+{#0} subtitles, today
+= {#0} subtítulos, hoy
+{#0} subtitles, yesterday
+= {#0} subtítulos, ayer
+{#0} subtitles, {#1} days ago
+= {#0} subtítulos, hace {#1} días
+{#0} subtitles, {1}
+= {#0} subtítulos, {1}
+{#0} subtitle, today
+= {#0} subtítulo, hoy
+{#0} subtitle, yesterday
+= {#0} subtítulo, ayer
+{#0} subtitle, {#1} days ago
+= {#0} subtítulo, hace {#1} días
+{#0} subtitle, {1}
+= {#0} subtítulo, {1}
+today
+= hoy
+yesterday
+= ayer
+{#0} days ago
+= hace {#0} días
+Take it off this page.
+= Quitarlo de esta página.
+The file stays.
+= El archivo se queda.
+The start page shows what you worked on last, with a picture of the video.
+= La página de inicio muestra en qué trabajaste, con una imagen del vídeo.
+One click, and you go on where you stopped.
+= Un clic, y sigues donde lo dejaste.
+Newer projects
+= Proyectos más nuevos
+Older projects
+= Proyectos más antiguos
+Straight to YouTube
+= Directo a YouTube
+With the ColorSubs extension in your browser
+= Con la extensión ColorSubs de tu navegador
+Your subtitles go to the ColorSubs extension in your browser, and it puts them on your video
+= Tus subtítulos van a la extensión ColorSubs de tu navegador, y ella los pone en tu vídeo
+The ColorSubs extension in your browser may get subtitles from this app
+= La extensión ColorSubs de tu navegador puede recibir subtítulos de esta app
+Your subtitles wait for the browser
+= Tus subtítulos esperan al navegador
+{#0} languages wait for the browser
+= {0} idiomas esperan al navegador
+Your subtitles are waiting in your browser
+= Tus subtítulos te esperan en el navegador
+Open the Subtitles page of your video in YouTube Studio. The ColorSubs window there has them already.
+= Abre la página Subtítulos de tu vídeo en YouTube Studio. La ventana de ColorSubs ya los tiene allí.
+Open YouTube Studio
+= Abrir YouTube Studio
+This needs the ColorSubs extension
+= Para esto hace falta la extensión ColorSubs
+It is a small helper for your browser that puts your subtitles on YouTube. You only set it up once.
+= Es un pequeño ayudante para tu navegador que pone tus subtítulos en YouTube. Solo se configura una vez.
+Which browser do you use?
+= ¿Qué navegador usas?
+Chrome or Edge
+= Chrome o Edge
+Click the button. Firefox opens and asks if you want to add ColorSubs.
+= Haz clic en el botón. Firefox se abre y pregunta si quieres añadir ColorSubs.
+Click Add.
+= Haz clic en Añadir.
+Firefox keeps it, so you only do this once.
+= Firefox la guarda, así que solo lo haces una vez.
+Open Firefox
+= Abrir Firefox
+Firefox isn't on this PC
+= Firefox no está en este PC
+Get Firefox first, or take the extension for Chrome or Edge.
+= Consigue primero Firefox, o usa la extensión para Chrome o Edge.
+Set up the extension
+= Configurar la extensión
+Type chrome://extensions or edge://extensions in the address bar.
+= Escribe chrome://extensions o edge://extensions en la barra de direcciones.
+Switch on Developer mode.
+= Activa el modo de desarrollador.
+Click Load unpacked and choose the folder that opens now.
+= Haz clic en Cargar descomprimida y elige la carpeta que se abre ahora.
+Put it into Firefox
+= Ponla en Firefox
+Put it into Chrome or Edge
+= Ponla en Chrome o Edge
+Show the folder
+= Mostrar la carpeta
+Click Export, then Straight to YouTube. The ColorSubs extension in your browser puts your subtitles on the video, one language or all of them.
+= Haz clic en Exportar y luego en Directo a YouTube. La extensión ColorSubs de tu navegador pone los subtítulos en el vídeo: un idioma o todos.
+That didn't work
+= No ha funcionado
+In many languages. It translates them first
+= En muchos idiomas. Primero los traduce
+You choose the languages, and ColorSubs translates your subtitles on this PC. Then all of them go to YouTube together.
+= Tú eliges los idiomas y ColorSubs traduce tus subtítulos en este PC. Luego van todos juntos a YouTube.
+People that look the same to colorblind people
+= Personas que se ven iguales para daltónicos
+Colors for everyone
+= Colores para todos
+About 1 in 12 boys and men can't tell some colors apart, most of all red and green. To them, these people look the same:
+= Alrededor de 1 de cada 12 chicos y hombres no distingue algunos colores, sobre todo el rojo y el verde. Para ellos, estas personas se ven iguales:
+What you see
+= Lo que ves tú
+What they see
+= Lo que ven ellos
+What they see with better colors
+= Lo que ven con colores mejores
+The new colors
+= Los colores nuevos
+Whoever talks the most keeps their color.
+= Quien más habla conserva su color.
+There are more people here than colors that everybody can tell apart. Their names in front of the subtitles help.
+= Aquí hay más personas que colores que todos puedan distinguir. Ayuda poner sus nombres delante de los subtítulos.
+Use the better colors
+= Usar los colores mejores
+Keep mine
+= Dejar los míos
+green
+= verde
+blue
+= azul
+white
+= blanco
+orange
+= naranja
+pink
+= rosa
+red
+= rojo
+gold
+= dorado
+purple
+= morado
+yellow
+= amarillo
+aqua
+= turquesa
+rose
+= fucsia
+royal
+= azul real
+lavender
+= lavanda
+brown
+= marrón
+Title and description
+= Título y descripción
+Also in many languages, for your video page
+= Para la página de tu vídeo, en muchos idiomas
+In many languages, with who has which color
+= En muchos idiomas, y quién tiene cada color
+Write them like on YouTube. ColorSubs translates them, and the extension puts them on your video, so people all over the world can read what it is about.
+= Escríbelos como en YouTube. ColorSubs los traduce y la extensión los pone en tu vídeo, para que gente de todo el mundo pueda leer de qué trata.
+Title
+= Título
+Description
+= Descripción
++ Turn on the subtitles
+= + Activa los subtítulos
++ Who has which color
+= + Quién tiene cada color
+Many people watch without subtitles and would never see your colors. This line tells them.
+= Mucha gente ve los vídeos sin subtítulos y nunca vería tus colores. Esta línea se lo dice.
+A list with a colored picture for everybody who talks
+= Una lista con un dibujito de color para cada persona que habla
+It is at the top, because YouTube shows the first lines without a click.
+= Está arriba del todo, porque YouTube muestra las primeras líneas sin hacer clic.
+It is at the end. On YouTube the dots have their colors. Click again when you change one.
+= Está al final. En YouTube los puntos tienen sus colores. Haz clic otra vez si cambias alguno.
+Nobody has a name yet. Close this, click Names under the timeline, and write who is who.
+= Todavía nadie tiene nombre. Cierra esto, haz clic en Nombres debajo de la línea de tiempo y escribe quién es quién.
+Links, hashtags, credits and names stay as they are in every language.
+= Los enlaces, hashtags, créditos y nombres se quedan igual en todos los idiomas.
+Copy the description
+= Copiar la descripción
+In many languages
+= En muchos idiomas
+Another program is using the clipboard. Try again.
+= Otro programa está usando el portapapeles. Inténtalo otra vez.
+The subtitles
+= Los subtítulos
+The title and the description of the video
+= El título y la descripción del vídeo
+Write them
+= Escribirlos
+Change them
+= Cambiarlos
+Your titles are waiting in your browser
+= Tus títulos te esperan en el navegador
+Your extension needs its update
+= Tu extensión necesita su actualización
+The titles need the new version of the ColorSubs extension. You set it up the same way as the first time.
+= Los títulos necesitan la nueva versión de la extensión ColorSubs. Se configura igual que la primera vez.
+Titles in all languages
+= Títulos en todos los idiomas
+Click Export, then Title and description. ColorSubs translates them, and the extension puts them on YouTube. It can also write who has which color.
+= Haz clic en Exportar y luego en Título y descripción. ColorSubs los traduce y la extensión los pone en YouTube. También escribe quién tiene cada color.
+Some people can't tell red and green apart. Fix shows you how they see your subtitles, and finds better colors with one click.
+= Algunas personas no distinguen el rojo del verde. Arreglar te muestra cómo ven tus subtítulos y encuentra colores mejores con un clic.
+Follow
+= Seguir
+Stop following
+= No seguir
+The subtitle stays in one place again
+= El subtítulo se queda otra vez en un sitio
+The subtitle moves along with somebody in the video. Click here, and then click them.
+= El subtítulo se mueve con alguien del vídeo. Haz clic aquí y luego en esa persona.
+This needs the video on this PC
+= Para esto el vídeo tiene que estar en este PC
+A YouTube link can only be played, but the app has to look at the pictures of the video. Open the video file with Load video.
+= Un enlace de YouTube solo se puede reproducir, pero la app tiene que mirar las imágenes del vídeo. Abre el archivo con Cargar vídeo.
+Open your video first. Then the app can look at its pictures.
+= Abre primero tu vídeo. Así la app puede mirar sus imágenes.
+This needs the speech helpers
+= Para esto hacen falta los ayudantes de voz
+They can read the pictures of a video too. Use Magic or Speech to text once, and the app gets them.
+= También pueden leer las imágenes de un vídeo. Usa una vez Magia o Voz a texto y la app los descarga.
+Click what the subtitle should follow
+= Haz clic en lo que debe seguir el subtítulo
+Click what the {#0} subtitles should follow
+= Haz clic en lo que deben seguir los {#0} subtítulos
+Following
+= Siguiendo
+Following {#0}%
+= Siguiendo {#0}%
+The subtitles stay in one place again.
+= Los subtítulos se quedan otra vez en un sitio.
+There is nothing to hold on to at this spot, everything around it looks the same. Click on an edge, a face or something with a pattern.
+= En este punto no hay nada a lo que agarrarse, todo alrededor se ve igual. Haz clic en un borde, una cara o algo con dibujo.
+This part of the video can't be read.
+= Esta parte del vídeo no se puede leer.
+I can't see it anymore from {0} on
+= Ya no lo veo a partir de {0}
+I can't see it before {0}
+= No lo veo antes de {0}
+Until then the subtitle follows it, and then it stays where it is. That is right when there is a cut. If not, click Stop following and try another spot, like an edge or a face.
+= Hasta ahí el subtítulo lo sigue y luego se queda quieto. Si hay un corte, está bien. Si no, haz clic en No seguir y prueba en otro punto, como un borde o una cara.
+Until then the subtitle waits at that place, and then it follows. That is right when there is a cut. If not, click Stop following and try another spot, like an edge or a face.
+= Hasta ahí el subtítulo espera en ese sitio y luego lo sigue. Si hay un corte, está bien. Si no, haz clic en No seguir y prueba en otro punto, como un borde o una cara.
+Subtitles that follow
+= Subtítulos que siguen
+Click Follow, and then click somebody in your video. The subtitle moves along with them, on YouTube too.
+= Haz clic en Seguir y luego en alguien de tu vídeo. El subtítulo se mueve con esa persona, también en YouTube.
+The subtitle stays in one place again.
+= El subtítulo se queda otra vez en un sitio.
+The subtitle follows it now. Drag the subtitle to put it closer or farther away.
+= El subtítulo ya lo sigue. Arrástralo para ponerlo más cerca o más lejos.
+{#0} subtitles follow it now. Drag one to put it closer or farther away.
+= {#0} subtítulos ya lo siguen. Arrastra uno para ponerlo más cerca o más lejos.
+Everybody who talks gets a color of their own, and every word lights up when it is said. The + next to the dots shows all 14 colors.
+= Cada persona que habla tiene su propio color, y cada palabra se ilumina cuando se dice. El + junto a los puntos muestra los 14 colores.
+On GitHub everybody can read it, and you need a free account there.
+= En GitHub lo puede leer todo el mundo, y allí necesitas una cuenta gratuita.
+Copy it and open GitHub
+= Copiar y abrir GitHub
+Copied! Paste it on the page that opens now with Ctrl+V.
+= ¡Copiado! Pégalo con Ctrl+V en la página que se abre ahora.

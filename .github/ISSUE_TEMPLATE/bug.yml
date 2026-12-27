@@ -1,0 +1,19 @@
+name: Bug report
+description: Something doesn't work the way it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please don't include private information.
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: What did you do right before it, and what did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report from the app
+      description: In ColorSubs, click the bug icon at the bottom right, then "Copy it and open GitHub". Paste the report here with Ctrl+V.
